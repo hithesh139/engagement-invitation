@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hithesh and Abbi's engagement invitation</title>
-<meta name="claude:search" content="An engagement invitation website for friends and family, opening with Lord Ganesha and Om Sri Ganeshaya Namaha, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: Ganesha drawn in light, temple doors that open as you scroll, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
+<meta name="claude:search" content="An engagement invitation website for friends and family, opening with a brass kuthuvilakku lamp that lights up and a Tamil welcome, Anbudan azhaikkirom, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: a lamp that lights up, temple doors that open as you scroll, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;700&family=Noto+Serif+Tamil:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#fbf6ec;--deep:#f4ebda;--mid:#fffdf8;--gold:#a8772a;--gold2:#8a5a14;--ink:#3b2a20;--soft:#6f5848;--jas:#5b2333;--line:rgba(168,119,42,.4)}
 *{box-sizing:border-box;min-width:0}
@@ -65,16 +65,17 @@ footer .mono svg{width:60px;height:38px}
 .layer{position:absolute;inset:0}
 .abs{position:absolute;left:0;right:0;text-align:center}
 
-/* scene 1: Ganesha */
-#s1{background:radial-gradient(80% 55% at 50% 38%,#5c1a2c,#2a0a13 70%,#1a060b);z-index:6}
-#s1 .halo{position:absolute;left:50%;top:330px;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;background:radial-gradient(circle,rgba(255,206,120,.42),rgba(255,206,120,0) 65%)}
-#gan{position:absolute;left:50%;top:200px;width:260px;height:260px;margin-left:-130px;color:#f0cf86;filter:drop-shadow(0 0 10px rgba(255,200,110,.55))}
-#gan .gl{stroke-dasharray:1 1;stroke-dashoffset:1}
-#s1 .mantra{top:520px;color:#f3d796;font:italic 500 36px/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em}
-#s1 .sub{top:576px;color:#e9c9a0;font-size:18px;letter-spacing:.24em;text-transform:uppercase}
+/* scene 1: the lamp is lit */
+#s1{background:radial-gradient(110% 70% at 50% 30%,var(--mid),var(--bg) 55%,var(--deep));z-index:6}
+#s1 .halo{position:absolute;left:50%;top:300px;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,96,.45),rgba(255,206,120,0) 65%)}
+#vil{position:absolute;left:50%;top:150px;width:200px;height:266px;margin-left:-100px;color:var(--gold)}
+#vil .gl{stroke-dasharray:1 1;stroke-dashoffset:1}
+#s1 .tamil{top:452px;white-space:nowrap;color:var(--jas);font:600 31px/1.35 "Noto Serif Tamil","Cormorant Garamond",serif}
+#s1 .mantra{top:512px;color:var(--gold2);font:italic 500 30px/1.2 "Cormorant Garamond",Georgia,serif}
+#s1 .sub{top:562px;color:var(--soft);font-size:17px;letter-spacing:.24em;text-transform:uppercase}
 .diya{position:absolute;bottom:120px;width:90px;height:90px}
 .diya.l{left:52px}.diya.r{right:52px}
-.dust{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#ffd98a;box-shadow:0 0 6px 2px rgba(255,217,138,.6)}
+.dust{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#d9a441;box-shadow:0 0 6px 2px rgba(217,164,65,.35)}
 
 /* doors */
 #doors{z-index:5;display:flex;perspective:1400px}
@@ -120,7 +121,7 @@ footer .mono svg{width:60px;height:38px}
 #date .city{color:var(--soft);font-size:20px;margin-top:4px}
 
 /* finale */
-#fin .ganesha{width:90px;height:90px;margin:0 auto;color:var(--gold)}
+#fin .tamil{font:600 30px/1.4 "Noto Serif Tamil","Cormorant Garamond",serif;color:var(--jas)}
 #fin .line{text-wrap:balance;font:italic 500 32px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--gold2);padding:0 54px;margin-top:22px}
 #fin .rings{width:110px;height:70px;margin-top:60px}
 #fin .who{font:500 48px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--jas);margin-top:8px}
@@ -152,10 +153,10 @@ footer .mono svg{width:60px;height:38px}
 
 /* the scroll story: a tall track with a pinned 9:16 stage that plays as you scroll */
 #story{position:relative;height:640vh;height:640svh}
-.pinwrap{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#2a0a13}
+.pinwrap{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 80% at 50% 30%,var(--bg),var(--deep))}
 .pinwrap .stage{box-shadow:0 0 60px rgba(0,0,0,.18)}
-.hint{position:absolute;left:0;right:0;bottom:150px;text-align:center;color:#f3d796;font:500 16px/1.3 Mukta,sans-serif;letter-spacing:.18em;text-transform:uppercase}
-.hint svg{width:30px;height:30px;margin:10px auto 0;color:#f3d796;animation:nudge 1.6s ease-in-out infinite}
+.hint{position:absolute;left:0;right:0;bottom:150px;text-align:center;color:var(--gold2);font:500 16px/1.3 Mukta,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.hint svg{width:30px;height:30px;margin:10px auto 0;color:var(--gold2);animation:nudge 1.6s ease-in-out infinite}
 @keyframes nudge{50%{transform:translateY(8px)}}
 .skip{position:absolute;right:12px;top:12px;z-index:9;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--gold);background:rgba(255,253,248,.9);color:var(--gold2);font:500 14px Mukta,sans-serif;text-decoration:none}
 .skip:focus-visible{outline:3px solid #f3d796;outline-offset:2px}
@@ -177,27 +178,6 @@ footer .mono svg{width:60px;height:38px}
    <g fill="#c9a159"><circle cx="14" cy="13" r="2"/><circle cx="42" cy="13" r="2"/><circle cx="28" cy="4.5" r="1.6"/><circle cx="28" cy="21.5" r="1.6"/></g>
    <path d="M14 13 Q21 1 28 13 T42 13 M14 13 Q21 25 28 13 T42 13 M42 13 Q49 1 56 13 M42 13 Q49 25 56 13 M0 13 Q7 1 14 13 M0 13 Q7 25 14 13" fill="none" stroke="#c9a159" stroke-width="1.1" opacity=".8"/>
   </pattern>
-  <symbol id="gansym" viewBox="0 0 120 120">
-   <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M46 34 Q47 23 53 19 Q56 12 60 8 Q64 12 67 19 Q73 23 74 34"/>
-    <path d="M52 29 Q60 22 68 29M55 19 Q60 16 65 19"/>
-    <path d="M44 34.5 H76 M43 38.5 H77"/>
-    <path d="M44 39 Q38 51 44 62 Q48 70 54 70"/>
-    <path d="M76 39 Q82 51 76 62 Q72 70 66 70"/>
-    <path d="M43 43 Q24 34 19 49 Q15 65 29 72 Q37 75 44 67"/>
-    <path d="M77 43 Q96 34 101 49 Q105 65 91 72 Q83 75 76 67"/>
-    <path d="M38 49 Q29 46 26 55 Q25 63 33 66"/>
-    <path d="M82 49 Q91 46 94 55 Q95 63 87 66"/>
-    <path d="M49 49 q4 -3.5 8 0 M63 49 q4 -3.5 8 0"/>
-    <path d="M55 53 C52 70 54 85 61 93 C67 100 78 99 80 92 C81 87 76 84 73 87"/>
-    <path d="M65 53 C65 66 64 79 68 86 C70 90 74 90 75 88"/>
-    <path d="M53 64 Q47 67 46 75"/>
-    <path d="M67 64 Q71 65 72 69"/>
-   </g>
-   <g fill="currentColor"><circle cx="60" cy="5.5" r="2"/><circle cx="53" cy="50" r="1.4"/><circle cx="67" cy="50" r="1.4"/><circle cx="50" cy="36.5" r="1"/><circle cx="60" cy="36.5" r="1"/><circle cx="70" cy="36.5" r="1"/></g>
-   <path d="M60 40 V45" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
-   <circle cx="60" cy="47.6" r="1.4" fill="#c0392b"/>
-  </symbol>
   <symbol id="rings" viewBox="0 0 72 46">
    <g fill="currentColor" opacity=".7"><path d="M3 31 Q6 23 15 23 Q12 31 3 31Z"/><path d="M5 22 Q11 15 17 19 Q11 25 5 22Z"/><path d="M69 31 Q66 23 57 23 Q60 31 69 31Z"/><path d="M67 22 Q61 15 55 19 Q61 25 67 22Z"/></g>
    <circle cx="29" cy="29" r="11.5" fill="none" stroke="currentColor" stroke-width="3"/>
@@ -213,7 +193,7 @@ footer .mono svg{width:60px;height:38px}
  <div class="pinwrap" id="pin">
   <div class="progress" id="prog"></div>
   <a class="skip" href="#invite">Skip to details</a>
-<div class="stage" id="stage" role="img" aria-label="Animated invitation that plays as you scroll: Om Sri Ganeshaya Namaha. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
+<div class="stage" id="stage" role="img" aria-label="Animated invitation that plays as you scroll: a brass lamp is lit with the Tamil welcome Anbudan azhaikkirom, we invite you with love. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
 
  <!-- cream world, behind the doors -->
  <div class="layer" id="world" aria-hidden="true">
@@ -356,7 +336,7 @@ footer .mono svg{width:60px;height:38px}
   </div>
 
   <div class="abs" id="fin" style="top:150px">
-   <svg class="ganesha" id="f1"><use href="#gansym"/></svg>
+   <div class="tamil" id="f1">நன்றி, வருக!</div>
    <div class="line" id="f2">Your presence and blessings would make the morning complete</div>
    <svg class="rings" id="f3"><use href="#rings"/></svg>
    <div class="who" id="f4">Hitheshvar &amp; Abbiraami</div>
@@ -378,32 +358,32 @@ footer .mono svg{width:60px;height:38px}
   <div class="seal" id="seal"><svg><use href="#rings"/></svg></div>
  </div>
 
- <!-- scene 1: Ganesha -->
+ <!-- scene 1: the lamp is lit -->
  <div class="layer" id="s1" aria-hidden="true">
   <div class="halo" id="halo"></div>
   <div id="dust"></div>
-  <svg id="gan" viewBox="0 0 120 120">
-   <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <path class="gl" pathLength="1" d="M46 34 Q47 23 53 19 Q56 12 60 8 Q64 12 67 19 Q73 23 74 34"/>
-    <path class="gl" pathLength="1" d="M52 29 Q60 22 68 29M55 19 Q60 16 65 19"/>
-    <path class="gl" pathLength="1" d="M44 34.5 H76 M43 38.5 H77"/>
-    <path class="gl" pathLength="1" d="M44 39 Q38 51 44 62 Q48 70 54 70"/>
-    <path class="gl" pathLength="1" d="M76 39 Q82 51 76 62 Q72 70 66 70"/>
-    <path class="gl" pathLength="1" d="M43 43 Q24 34 19 49 Q15 65 29 72 Q37 75 44 67"/>
-    <path class="gl" pathLength="1" d="M77 43 Q96 34 101 49 Q105 65 91 72 Q83 75 76 67"/>
-    <path class="gl" pathLength="1" d="M38 49 Q29 46 26 55 Q25 63 33 66"/>
-    <path class="gl" pathLength="1" d="M82 49 Q91 46 94 55 Q95 63 87 66"/>
-    <path class="gl" pathLength="1" d="M49 49 q4 -3.5 8 0 M63 49 q4 -3.5 8 0"/>
-    <path class="gl" pathLength="1" d="M55 53 C52 70 54 85 61 93 C67 100 78 99 80 92 C81 87 76 84 73 87"/>
-    <path class="gl" pathLength="1" d="M65 53 C65 66 64 79 68 86 C70 90 74 90 75 88"/>
-    <path class="gl" pathLength="1" d="M53 64 Q47 67 46 75"/>
-    <path class="gl" pathLength="1" d="M67 64 Q71 65 72 69"/>
+  <svg id="vil" viewBox="0 0 120 160">
+   <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="gl" pathLength="1" d="M24 152 H96"/>
+    <path class="gl" pathLength="1" d="M32 150 Q60 132 88 150"/>
+    <path class="gl" pathLength="1" d="M56 138 V70 M64 138 V70"/>
+    <path class="gl" pathLength="1" d="M48 118 Q60 110 72 118 Q60 126 48 118Z"/>
+    <path class="gl" pathLength="1" d="M50 94 Q60 87 70 94 Q60 101 50 94Z"/>
+    <path class="gl" pathLength="1" d="M18 62 Q60 86 102 62 L94 54 H26 Z"/>
+    <path class="gl" pathLength="1" d="M50 54 Q60 34 70 54"/>
+    <path class="gl" pathLength="1" d="M60 36 Q54 26 60 12 Q66 26 60 36"/>
    </g>
-   <g class="gdots" fill="currentColor"><circle cx="60" cy="5.5" r="2"/><circle cx="53" cy="50" r="1.4"/><circle cx="67" cy="50" r="1.4"/><circle cx="50" cy="36.5" r="1"/><circle cx="60" cy="36.5" r="1"/><circle cx="70" cy="36.5" r="1"/></g>
-   <g class="gdots"><path d="M60 40 V45" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/><circle cx="60" cy="47.6" r="1.4" fill="#c0392b"/></g>
+   <g class="lit">
+    <circle cx="60" cy="44" r="40" fill="#ffd27a" opacity=".22"/>
+    <path class="lfl" d="M24 52 C28 45 28 39 24 32 C20 39 20 45 24 52Z" fill="#ffae33"/>
+    <path class="lfl" d="M42 53 C46 46 46 40 42 33 C38 40 38 46 42 53Z" fill="#ffae33"/>
+    <path class="lfl" d="M78 53 C82 46 82 40 78 33 C74 40 74 46 78 53Z" fill="#ffae33"/>
+    <path class="lfl" d="M96 52 C100 45 100 39 96 32 C92 39 92 45 96 52Z" fill="#ffae33"/>
+   </g>
   </svg>
-  <div class="abs mantra" id="mantra">Om Sri Ganeshaya Namaha</div>
-  <div class="abs sub" id="msub">An invitation</div>
+  <div class="abs tamil" id="tamil">அன்புடன் அழைக்கிறோம்</div>
+  <div class="abs mantra" id="mantra">With love, we invite you</div>
+  <div class="abs sub" id="msub">An engagement invitation</div>
   <div class="hint" id="hint">Scroll to open<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
   <svg class="diya l" viewBox="0 0 90 90" id="diyaL"></svg>
   <svg class="diya r" viewBox="0 0 90 90" id="diyaR"></svg>
@@ -466,7 +446,7 @@ footer .mono svg{width:60px;height:38px}
 (()=>{
 const $=id=>document.getElementById(id);
 const END=34000;
-const INTRO=3600; // Ganesha draws himself on load; scrolling plays the rest
+const INTRO=3600; // the lamp draws itself and is lit on load; scrolling plays the rest
 
 // fit the 540x960 stage to the screen: fill a phone's height (trimming a little off the sides), fit inside wider screens
 const fit=()=>{const h=$('pin').clientHeight,k=Math.min(h/960,innerWidth/500);$('stage').style.setProperty('--k',k)};
@@ -489,20 +469,20 @@ $('lampL').innerHTML=lamp;$('lampR').innerHTML=lamp;
 let ap='';for(let i=0;i<14;i++){const x=50+((i*53)%300);ap+=`<ellipse class="petalsvg" cx="${x}" cy="0" rx="4" ry="2.4" fill="${['#e8456a','#f6b7c8','#f08a1c','#e8456a','#d9a441'][i%5]}" opacity=".85" style="animation-duration:${(7+(i*37)%6).toFixed(1)}s;animation-delay:${(-(i*1.3)).toFixed(1)}s"/>`}
 $('apetals').innerHTML=ap;
 
-/* ---------- scene 1: Ganesha (0 to 5.4s) ---------- */
-document.querySelectorAll('#gan .gl').forEach((p,i)=>A(p,[{strokeDashoffset:1},{strokeDashoffset:0}],500+i*120,1500,{ease:'ease-in-out'}));
-document.querySelectorAll('#gan .gdots').forEach(g=>A(g,[{opacity:0},{opacity:1}],2500,600));
-A('gan',[{transform:'scale(.92)'},{transform:'scale(1.04)'}],0,5400,{ease:'ease-out'});
+/* ---------- scene 1: the kuthuvilakku is lit (0 to 5.4s) ---------- */
+document.querySelectorAll('#vil .gl').forEach((p,i)=>A(p,[{strokeDashoffset:1},{strokeDashoffset:0}],300+i*140,1300,{ease:'ease-in-out'}));
+document.querySelectorAll('#vil .lfl').forEach((f,i)=>{f.style.transformBox='fill-box';f.style.transformOrigin='50% 100%';A(f,[{opacity:0,transform:'scale(.2)'},{opacity:1,transform:'scale(1)'}],2000+i*150,500);A(f,[{scale:'1 1'},{scale:'.9 1.12'},{scale:'1.05 .95'}],0,1200+i*170,{it:Infinity,dir:'alternate',ease:'ease-in-out'})});
+A(document.querySelector('#vil circle'),[{opacity:0},{opacity:.22}],2200,800);
+A('vil',[{transform:'scale(.94)'},{transform:'scale(1.03)'}],0,5400,{ease:'ease-out'});
 A('halo',[{opacity:0,transform:'scale(.6)'},{opacity:1,transform:'scale(1)'}],300,2200);
 A('halo',[{opacity:1},{opacity:.7}],2500,1400,{it:Infinity,dir:'alternate',ease:'ease-in-out',fill:'forwards'});
-fade('mantra',2700,null,{d:1200});fade('msub',3400,null,{d:1000});
+fade('tamil',2500,null,{d:1100});fade('mantra',2900,null,{d:1100});fade('msub',3400,null,{d:1000});
 const diya=`<ellipse cx="45" cy="74" rx="34" ry="8" fill="#6b3a12" opacity=".5"/><path d="M12 62 Q45 92 78 62 Q45 70 12 62Z" fill="#c9883a"/><path d="M12 62 Q45 70 78 62" fill="none" stroke="#f2c071" stroke-width="2"/><circle cx="45" cy="40" r="26" fill="#ffcf7a" opacity=".25" class="dglow"/><path class="dfl" d="M45 30 C53 42 52 56 45 60 C38 56 37 42 45 30Z" fill="#ffae33"/><path class="dfl" d="M45 42 C49 48 49 56 45 58 C41 56 41 48 45 42Z" fill="#fff1b8"/>`;
 ['diyaL','diyaR'].forEach((d,i)=>{$(d).innerHTML=diya;fade(d,200+i*250,null,{from:'scale(.8)',d:800});
  $(d).querySelectorAll('.dfl').forEach(f=>{f.style.transformBox='fill-box';f.style.transformOrigin='50% 100%';A(f,[{transform:'scale(1,1)'},{transform:'scale(.88,1.14)'},{transform:'scale(1.05,.95)'}],0,1300+i*200,{it:Infinity,dir:'alternate',ease:'ease-in-out'})})});
 let du='';for(let i=0;i<26;i++)du+=`<i class="dust" style="left:${(4+rnd()*92).toFixed(1)}%"></i>`;$('dust').innerHTML=du;
 $('dust').querySelectorAll('i').forEach(d=>{const dur=3500+rnd()*3000;A(d,[{transform:'translateY(0)',opacity:0},{opacity:.9,offset:.2},{transform:`translate(${(rnd()*60-30).toFixed(0)}px,-760px)`,opacity:0}],-rnd()*dur,dur,{it:Infinity,ease:'linear'})});
 A('s1',[{opacity:1},{opacity:0}],4700,800,{ease:'ease-in'});
-A('pin',[{backgroundColor:'#2a0a13'},{backgroundColor:'#efe4cf'}],4700,800,{ease:'ease-in'});
 
 /* ---------- doors (5.4 to 8.4s) ---------- */
 A('seal',[{transform:'scale(1)',boxShadow:'0 0 0 8px rgba(168,119,42,.25),0 10px 34px rgba(110,70,10,.3)'},{transform:'scale(1.06)',boxShadow:'0 0 0 22px rgba(168,119,42,.1),0 10px 34px rgba(110,70,10,.3)'}],4800,700,{it:3,dir:'alternate',ease:'ease-in-out'});
