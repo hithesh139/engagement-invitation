@@ -122,6 +122,8 @@ html.locked .doors{display:flex}
 .music svg{width:22px;height:22px}
 .music .on{display:none}.music[aria-pressed=true] .on{display:block}.music[aria-pressed=true] .off{display:none}
 .cal{margin-left:8px}
+.watch{gap:8px;margin-top:26px}
+.watch svg{width:20px;height:20px}
 
 /* animation */
 .petal{animation:fall linear infinite;transform-box:fill-box}
@@ -228,6 +230,7 @@ html:not(.locked) body:not(.ready) .groom,html:not(.locked) body:not(.ready) .br
  <div class="wrap">
   <a class="mono" href="#hero" aria-label="Back to top"><svg aria-hidden="true"><use href="#rings"/></svg></a>
   <ul>
+   <li><a href="video.html">Video invite</a></li>
    <li><a href="#invite">Invitation</a></li>
    <li><a href="#details">Details</a></li>
   </ul>
@@ -358,6 +361,7 @@ html:not(.locked) body:not(.ready) .groom,html:not(.locked) body:not(.ready) .br
     <div><b id="m">–</b><span>minutes</span></div>
     <div><b id="s">–</b><span>seconds</span></div>
    </div>
+   <a class="go watch rise" href="video.html"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the video invitation</a>
   </div>
  </div>
 </header>
