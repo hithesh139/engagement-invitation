@@ -41,8 +41,9 @@ svg{display:block}
 .ghost:hover{background:rgba(168,119,42,.12)}
 
 footer{background:var(--deep);text-align:center;color:var(--soft);font-size:15px}
-footer .mono{font-size:32px;display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:4px}
-footer .mono svg{width:60px;height:38px}
+footer .mono{font:600 32px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--gold2);display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:6px}
+footer .mono svg{width:84px;height:84px;color:var(--gold2)}
+#fplace{display:block}
 
 
 /* blessings */
@@ -88,7 +89,7 @@ footer .mono svg{width:60px;height:38px}
 .dtor{position:absolute;top:0;left:0;right:0;height:34px;z-index:2;background:radial-gradient(circle,#f08a1c 0 8px,#f9c23c 9px 10px,transparent 11px) 0 0/44px 30px,radial-gradient(ellipse 6px 14px at 50% 50%,#2f7a3a 98%,transparent) 22px 4px/44px 30px}
 .dtext{position:absolute;top:150px;left:0;right:0;z-index:2;text-align:center;color:var(--gold2);font:italic 500 40px/1.2 "Cormorant Garamond",Georgia,serif}
 .seal{position:absolute;left:50%;top:50%;z-index:2;width:170px;height:170px;margin:-85px 0 0 -85px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7dc95,#d9a441 45%,#8c5a14);color:#4a2f10;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(168,119,42,.25),0 10px 34px rgba(110,70,10,.3)}
-.seal svg{width:96px;height:62px}
+.seal svg{width:132px;height:132px}
 
 /* cream world */
 .kolam{position:absolute;left:0;width:100%;height:26px;background:var(--deep)}
@@ -123,7 +124,7 @@ footer .mono svg{width:60px;height:38px}
 /* finale */
 #fin .tamil{font:600 30px/1.4 "Noto Serif Tamil","Cormorant Garamond",serif;color:var(--jas)}
 #fin .line{text-wrap:balance;font:italic 500 32px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--gold2);padding:0 54px;margin-top:22px}
-#fin .rings{width:110px;height:70px;margin-top:60px}
+#fin .mono{width:120px;height:120px;margin:44px auto 0;color:var(--gold2)}
 #fin .who{font:500 48px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--jas);margin-top:8px}
 #fin .when{color:var(--soft);font-size:21px;line-height:1.45;margin-top:10px}
 #fin .see{font:italic 500 30px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--gold2);margin-top:40px}
@@ -167,6 +168,35 @@ footer .mono svg{width:60px;height:38px}
 .count b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(28px,4vw,40px);color:var(--jas);line-height:1.1;font-variant-numeric:tabular-nums}
 .count span{font-size:14px;color:var(--soft)}
 .done{margin-top:22px;font-size:22px;color:var(--gold2)}
+
+/* language switch and Tamil typography */
+.lang{position:fixed;left:max(12px,env(safe-area-inset-left,0px));top:12px;z-index:21;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--gold);background:rgba(255,253,248,.9);color:var(--gold2);font:600 15px "Noto Serif Tamil",Mukta,sans-serif;cursor:pointer}
+.lang:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+html[lang=ta] body :is(h1,h2,h3,p,a,button,span,div,b){font-family:"Noto Serif Tamil","Cormorant Garamond",Georgia,serif;font-style:normal;letter-spacing:0}
+html[lang=ta] .lang{font-family:Mukta,sans-serif}
+html[lang=ta] #names .n{font-size:50px;line-height:1.25}
+html[lang=ta] #names .n small{display:none}
+html[lang=ta] .t3 .a{font-size:27px;line-height:1.45}
+html[lang=ta] .t3 .b{font-size:20px;line-height:1.6}
+html[lang=ta] #date .eyebrow,html[lang=ta] #s1 .sub,html[lang=ta] .hint{letter-spacing:0;text-transform:none}
+html[lang=ta] #date .eyebrow{font-size:16px}
+html[lang=ta] #date .day{font-size:26px}
+html[lang=ta] #date .big{font-size:46px;line-height:1.3}
+html[lang=ta] #date .time{font-size:20px}
+html[lang=ta] #date .venue{font-size:30px;line-height:1.4}
+html[lang=ta] #fin .line{font-size:24px;line-height:1.6}
+html[lang=ta] #fin .who{font-size:36px;line-height:1.4}
+html[lang=ta] #fin .see{font-size:22px}
+html[lang=ta] .dtext{font-size:30px}
+html[lang=ta] #s1 .mantra{font-size:24px;top:518px}
+html[lang=ta] .hint{font-size:15px}
+html[lang=ta] #invite h2,html[lang=ta] #details h2{font-size:clamp(28px,4.4vw,44px);line-height:1.4}
+html[lang=ta] #invite p{font-size:17px;line-height:1.9}
+html[lang=ta] .card h3{font-size:24px}
+html[lang=ta] .big{font-size:21px;line-height:1.5}
+html[lang=ta] .count span{font-size:12px}
+html[lang=ta] .go{font-size:15px}
+html[lang=ta] footer .mono{font-size:26px}
 @media(prefers-reduced-motion:reduce){.hint svg,.flame,.sway,.glow,.blink,.garland,.pallu,.spark,.heart,.petalsvg{animation:none!important}.heart,.petalsvg,#petals,#dust{display:none}}
 </style>
 </head>
@@ -178,6 +208,20 @@ footer .mono svg{width:60px;height:38px}
    <g fill="#c9a159"><circle cx="14" cy="13" r="2"/><circle cx="42" cy="13" r="2"/><circle cx="28" cy="4.5" r="1.6"/><circle cx="28" cy="21.5" r="1.6"/></g>
    <path d="M14 13 Q21 1 28 13 T42 13 M14 13 Q21 25 28 13 T42 13 M42 13 Q49 1 56 13 M42 13 Q49 25 56 13 M0 13 Q7 1 14 13 M0 13 Q7 25 14 13" fill="none" stroke="#c9a159" stroke-width="1.1" opacity=".8"/>
   </pattern>
+  <symbol id="ha" viewBox="0 0 120 120">
+   <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.6"/>
+   <circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width=".8" opacity=".7"/>
+   <g fill="currentColor"><circle cx="112.5" cy="60.0" r="1.3"/><circle cx="110.7" cy="73.6" r="1.3"/><circle cx="105.5" cy="86.2" r="1.3"/><circle cx="97.1" cy="97.1" r="1.3"/><circle cx="86.2" cy="105.5" r="1.3"/><circle cx="73.6" cy="110.7" r="1.3"/><circle cx="46.4" cy="110.7" r="1.3"/><circle cx="33.8" cy="105.5" r="1.3"/><circle cx="22.9" cy="97.1" r="1.3"/><circle cx="14.5" cy="86.2" r="1.3"/><circle cx="9.3" cy="73.6" r="1.3"/><circle cx="7.5" cy="60.0" r="1.3"/><circle cx="9.3" cy="46.4" r="1.3"/><circle cx="14.5" cy="33.8" r="1.3"/><circle cx="22.9" cy="22.9" r="1.3"/><circle cx="33.7" cy="14.5" r="1.3"/><circle cx="46.4" cy="9.3" r="1.3"/><circle cx="73.6" cy="9.3" r="1.3"/><circle cx="86.2" cy="14.5" r="1.3"/><circle cx="97.1" cy="22.9" r="1.3"/><circle cx="105.5" cy="33.7" r="1.3"/><circle cx="110.7" cy="46.4" r="1.3"/></g>
+   <path d="M60 2.5 L63.5 6.5 L60 10.5 L56.5 6.5Z M60 109.5 L63.5 113.5 L60 117.5 L56.5 113.5Z" fill="currentColor"/>
+   <path d="M60 15 Q55 20 60 26 Q65 20 60 15Z M60 26 Q52 22 49 25 Q54 29 60 26Z M60 26 Q68 22 71 25 Q66 29 60 26Z" fill="currentColor" opacity=".85"/>
+   <path d="M58 94 Q46 86 36 92 Q46 99 58 94Z M62 94 Q74 86 84 92 Q74 99 62 94Z" fill="currentColor" opacity=".8"/>
+   <circle cx="60" cy="94" r="2" fill="currentColor"/>
+   <g fill="currentColor" font-family="Cormorant Garamond,Georgia,serif" text-anchor="middle">
+    <text x="35.5" y="79" font-size="50" font-weight="600">H</text>
+    <text x="85.5" y="79" font-size="50" font-weight="600">A</text>
+    <text x="60.5" y="72" font-size="24" font-style="italic" font-weight="500" opacity=".85">&amp;</text>
+   </g>
+  </symbol>
   <symbol id="rings" viewBox="0 0 72 46">
    <g fill="currentColor" opacity=".7"><path d="M3 31 Q6 23 15 23 Q12 31 3 31Z"/><path d="M5 22 Q11 15 17 19 Q11 25 5 22Z"/><path d="M69 31 Q66 23 57 23 Q60 31 69 31Z"/><path d="M67 22 Q61 15 55 19 Q61 25 67 22Z"/></g>
    <circle cx="29" cy="29" r="11.5" fill="none" stroke="currentColor" stroke-width="3"/>
@@ -192,7 +236,8 @@ footer .mono svg{width:60px;height:38px}
 <section id="story" aria-label="The invitation">
  <div class="pinwrap" id="pin">
   <div class="progress" id="prog"></div>
-  <a class="skip" href="#invite">Skip to details</a>
+  <button class="lang" id="lang" lang="ta" aria-label="தமிழில் படிக்க / Read in Tamil">தமிழ்</button>
+  <a class="skip" href="#invite" data-ta="விவரங்களுக்குச் செல்ல">Skip to details</a>
 <div class="stage" id="stage" role="img" aria-label="Animated invitation that plays as you scroll: a brass lamp is lit with the Tamil welcome Anbudan azhaikkirom, we invite you with love. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
 
  <!-- cream world, behind the doors -->
@@ -309,39 +354,39 @@ footer .mono svg{width:60px;height:38px}
   </div>
 
   <div class="abs t3" id="t3">
-   <div class="a">With the blessings of our families</div>
-   <div class="b">we joyfully invite you to celebrate the engagement of</div>
+   <div class="a" data-ta="எங்கள் குடும்பத்தினரின் ஆசியுடன்">With the blessings of our families</div>
+   <div class="b" data-ta="நிச்சயதார்த்த விழாவிற்கு உங்களை மகிழ்வுடன் அழைக்கிறோம்">we joyfully invite you to celebrate the engagement of</div>
   </div>
 
   <div class="abs" id="names">
    <svg class="rings" id="nrings"><use href="#rings"/></svg>
-   <div class="n" id="n1">Hitheshvar<small>R R</small></div>
+   <div class="n" id="n1" data-ta="ஹிதேஷ்வர்">Hitheshvar<small>R R</small></div>
    <div class="amp" id="namp">&amp;</div>
-   <div class="n" id="n2">Abbiraami<small>V R</small></div>
+   <div class="n" id="n2" data-ta="அபிராமி">Abbiraami<small>V R</small></div>
    <svg class="rule" id="nrule" viewBox="0 0 260 18"><path d="M0 9H105M155 9H260" stroke="#a8772a" stroke-width="1"/><path d="M130 1L139 9L130 17L121 9Z" fill="#a8772a"/><circle cx="112" cy="9" r="2.5" fill="#a8772a"/><circle cx="148" cy="9" r="2.5" fill="#a8772a"/></svg>
   </div>
 
   <svg id="rangoli" viewBox="0 0 320 320"></svg>
   <div class="abs" id="date">
-   <div class="eyebrow" id="d1">Save the date</div>
-   <div class="day" id="d2">Monday</div>
-   <div class="big" id="d3">8 February 2027</div>
-   <div class="time" id="d4">9:00 to 10:30 AM</div>
+   <div class="eyebrow" id="d1" data-ta="நாள் குறித்துக்கொள்ளுங்கள்">Save the date</div>
+   <div class="day" id="d2" data-ta="திங்கட்கிழமை">Monday</div>
+   <div class="big" id="d3" data-ta="8 பிப்ரவரி 2027">8 February 2027</div>
+   <div class="time" id="d4" data-ta="காலை 9:00 முதல் 10:30 வரை">9:00 to 10:30 AM</div>
    <div class="div" id="d5"></div>
    <div id="d6">
     <svg class="pin" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
-    <div class="venue">Mango Meadows</div>
-    <div class="city">Salem, Tamil Nadu</div>
+    <div class="venue" data-ta="மேங்கோ மெடோஸ்">Mango Meadows</div>
+    <div class="city" data-ta="சேலம், தமிழ்நாடு">Salem, Tamil Nadu</div>
    </div>
   </div>
 
   <div class="abs" id="fin" style="top:150px">
    <div class="tamil" id="f1">நன்றி, வருக!</div>
-   <div class="line" id="f2">Your presence and blessings would make the morning complete</div>
-   <svg class="rings" id="f3"><use href="#rings"/></svg>
-   <div class="who" id="f4">Hitheshvar &amp; Abbiraami</div>
-   <div class="when" id="f5">Monday, 8 February 2027 · 9:00 AM<br>Mango Meadows, Salem</div>
-   <div class="see" id="f6">Scroll down for the details</div>
+   <div class="line" id="f2" data-ta="தங்கள் வருகையும் ஆசியும் எங்கள் விழாவை நிறைவாக்கும்">Your presence and blessings would make the morning complete</div>
+   <svg class="mono" id="f3"><use href="#ha"/></svg>
+   <div class="who" id="f4" data-ta="ஹிதேஷ்வர் &amp; அபிராமி">Hitheshvar &amp; Abbiraami</div>
+   <div class="when" id="f5" data-ta="திங்கள், 8 பிப்ரவரி 2027 · காலை 9:00&lt;br&gt;மேங்கோ மெடோஸ், சேலம்">Monday, 8 February 2027 · 9:00 AM<br>Mango Meadows, Salem</div>
+   <div class="see" id="f6" data-ta="விவரங்களுக்குக் கீழே உருட்டுங்கள்">Scroll down for the details</div>
   </div>
   <div id="shower"></div>
 
@@ -352,10 +397,10 @@ footer .mono svg{width:60px;height:38px}
  <!-- temple doors -->
  <div class="layer" id="doors" aria-hidden="true">
   <div class="dtor"></div>
-  <div class="dtext" id="dtext">You have an invitation</div>
+  <div class="dtext" id="dtext" data-ta="உங்களுக்கு ஓர் அழைப்பு">You have an invitation</div>
   <div class="door l" id="dl"></div>
   <div class="door r" id="dr"></div>
-  <div class="seal" id="seal"><svg><use href="#rings"/></svg></div>
+  <div class="seal" id="seal"><svg><use href="#ha"/></svg></div>
  </div>
 
  <!-- scene 1: the lamp is lit -->
@@ -382,9 +427,9 @@ footer .mono svg{width:60px;height:38px}
    </g>
   </svg>
   <div class="abs tamil" id="tamil">அன்புடன் அழைக்கிறோம்</div>
-  <div class="abs mantra" id="mantra">With love, we invite you</div>
-  <div class="abs sub" id="msub">An engagement invitation</div>
-  <div class="hint" id="hint">Scroll to open<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+  <div class="abs mantra" id="mantra" data-ta="நிச்சயதார்த்த அழைப்பிதழ்">With love, we invite you</div>
+  <div class="abs sub" id="msub" data-ta="">An engagement invitation</div>
+  <div class="hint" id="hint"><span data-ta="திறக்க உருட்டுங்கள்">Scroll to open</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
   <svg class="diya l" viewBox="0 0 90 90" id="diyaL"></svg>
   <svg class="diya r" viewBox="0 0 90 90" id="diyaR"></svg>
  </div>
@@ -397,17 +442,17 @@ footer .mono svg{width:60px;height:38px}
 
 <section id="invite" class="band">
  <div class="wrap">
-  <h2>You're invited</h2>
-  <p>Please join us and our families as we exchange rings and begin a new chapter together. Your presence and blessings would make the morning complete.</p>
-  <p class="date" style="margin-top:26px">Monday, 8 February 2027</p>
+  <h2 data-ta="அன்புடன் அழைக்கிறோம்">You're invited</h2>
+  <p data-ta="எங்கள் குடும்பத்தினருடன் இணைந்து, நாங்கள் மோதிரம் மாற்றி புதிய வாழ்க்கையைத் தொடங்கும் இந்த இனிய காலையில் கலந்துகொள்ளுங்கள். உங்கள் வருகையும் ஆசியும் இந்நாளை நிறைவாக்கும்.">Please join us and our families as we exchange rings and begin a new chapter together. Your presence and blessings would make the morning complete.</p>
+  <p class="date" style="margin-top:26px" data-ta="திங்கள், 8 பிப்ரவரி 2027">Monday, 8 February 2027</p>
    <div class="count" id="count" aria-live="off">
-    <div><b id="d">–</b><span>days</span></div>
-    <div><b id="h">–</b><span>hours</span></div>
-    <div><b id="m">–</b><span>minutes</span></div>
-    <div><b id="s">–</b><span>seconds</span></div>
+    <div><b id="d">–</b><span data-ta="நாட்கள்">days</span></div>
+    <div><b id="h">–</b><span data-ta="மணி">hours</span></div>
+    <div><b id="m">–</b><span data-ta="நிமிடம்">minutes</span></div>
+    <div><b id="s">–</b><span data-ta="வினாடி">seconds</span></div>
    </div>
-  <button class="go bless" id="bless">Shower your blessings</button>
-  <p class="thanks" id="thanks" hidden>Thank you! We felt that from here.</p>
+  <button class="go bless" id="bless" data-ta="உங்கள் ஆசிகளைப் பொழியுங்கள்">Shower your blessings</button>
+  <p class="thanks" id="thanks" hidden data-ta="நன்றி! உங்கள் ஆசி எங்களை வந்தடைந்தது.">Thank you! We felt that from here.</p>
  </div>
 </section>
 
@@ -415,19 +460,19 @@ footer .mono svg{width:60px;height:38px}
 
 <section id="details" class="band">
  <div class="wrap">
-  <h2>The engagement</h2>
+  <h2 data-ta="நிச்சயதார்த்தம்">The engagement</h2>
   <div class="cards">
    <div class="card">
-    <h3>When</h3>
-    <p class="big">Monday, 8 February 2027</p>
-    <p class="sub">9:00 to 10:30 AM</p>
-    <a class="go ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Engagement%20of%20Hitheshvar%20R%20R%20%26%20Abbiraami%20V%20R&amp;dates=20270208T033000Z%2F20270208T050000Z&amp;location=Mango%20Meadows%2C%20Salem&amp;details=Engagement%20ceremony%2C%209%3A00%20to%2010%3A30%20AM" target="_blank" rel="noopener">Add to Google Calendar</a>
+    <h3 data-ta="எப்போது">When</h3>
+    <p class="big" data-ta="திங்கள், 8 பிப்ரவரி 2027">Monday, 8 February 2027</p>
+    <p class="sub" data-ta="காலை 9:00 முதல் 10:30 வரை">9:00 to 10:30 AM</p>
+    <a class="go ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Engagement%20of%20Hitheshvar%20R%20R%20%26%20Abbiraami%20V%20R&amp;dates=20270208T033000Z%2F20270208T050000Z&amp;location=Mango%20Meadows%2C%20Salem&amp;details=Engagement%20ceremony%2C%209%3A00%20to%2010%3A30%20AM" target="_blank" rel="noopener" data-ta="கூகுள் காலெண்டரில் சேர்க்க">Add to Google Calendar</a>
    </div>
    <div class="card">
-    <h3>Where</h3>
-    <p class="big">Mango Meadows</p>
-    <p class="sub">Salem, Tamil Nadu</p>
-    <a class="go" href="https://maps.app.goo.gl/mPRbHtMac7SxqhMr8" target="_blank" rel="noopener">Get directions</a>
+    <h3 data-ta="எங்கே">Where</h3>
+    <p class="big" data-ta="மேங்கோ மெடோஸ்">Mango Meadows</p>
+    <p class="sub" data-ta="சேலம், தமிழ்நாடு">Salem, Tamil Nadu</p>
+    <a class="go" href="https://maps.app.goo.gl/mPRbHtMac7SxqhMr8" target="_blank" rel="noopener" data-ta="வழி காட்டு">Get directions</a>
    </div>
   </div>
  </div>
@@ -438,8 +483,8 @@ footer .mono svg{width:60px;height:38px}
 <button class="music" id="music" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor" stroke="none"/><path class="on" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg><span id="mlabel">Play music</span></button>
 
 <footer class="band">
- <span class="mono"><svg aria-hidden="true"><use href="#rings"/></svg>Hitheshvar &amp; Abbiraami</span>
- Mango Meadows, Salem · 8 February 2027
+ <span class="mono"><svg aria-hidden="true"><use href="#ha"/></svg><span id="fnames" data-ta="ஹிதேஷ்வர் &amp; அபிராமி">Hitheshvar &amp; Abbiraami</span></span>
+ <span id="fplace" data-ta="மேங்கோ மெடோஸ், சேலம் · 8 பிப்ரவரி 2027">Mango Meadows, Salem · 8 February 2027</span>
 </footer>
 
 <script>
@@ -578,7 +623,7 @@ seek(0);kick();
  let timer;
  const tick=()=>{
   const ms=target-Date.now();
-  if(ms<=0){el('count').outerHTML='<p class="done">Today is the day!</p>';clearInterval(timer);return}
+  if(ms<=0){el('count').outerHTML='<p class="done">'+(window.L?L('today'):'Today is the day!')+'</p>';clearInterval(timer);return}
   const s=Math.floor(ms/1000);
   el('d').textContent=Math.floor(s/86400);
   el('h').textContent=Math.floor(s%86400/3600);
@@ -609,9 +654,34 @@ seek(0);kick();
     [[base/2,.07],[base*3/4,.04],[base,.05]].forEach(([f,v])=>{const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(master);o.start()})}
    playing=!playing;
    if(playing){ac.resume();phrase();loop=setInterval(phrase,680)}else{clearInterval(loop);ac.suspend()}
-   el('music').setAttribute('aria-pressed',String(playing));el('mlabel').textContent=playing?'Pause music':'Play music';
+   el('music').setAttribute('aria-pressed',String(playing));el('mlabel').textContent=window.L?L(playing?'pause':'play'):(playing?'Pause music':'Play music');
   }catch(e){el('mlabel').textContent='Music unavailable'}
  });
+}
+</script>
+<script>
+{
+ // English / Tamil switch: every translatable element carries its Tamil text in data-ta
+ const h=document.documentElement,btn=document.getElementById('lang');
+ const els=[...document.querySelectorAll('[data-ta]')];
+ els.forEach(e=>e.dataset.en=e.innerHTML);
+ const TA={title:'ஹிதேஷ்வர் & அபிராமி நிச்சயதார்த்த அழைப்பிதழ்',play:'இசை இயக்கு',pause:'இசை நிறுத்து',today:'இன்றுதான் அந்த இனிய நாள்!'};
+ const EN={title:document.title,play:'Play music',pause:'Pause music',today:'Today is the day!'};
+ window.L=k=>(h.lang==='ta'?TA:EN)[k];
+ const set=lang=>{
+  h.lang=lang;
+  for(const e of els){const v=lang==='ta'?e.dataset.ta:e.dataset.en;e.innerHTML=v;e.hidden=lang==='ta'&&v===''?true:(e.id==='thanks'?e.hidden:false)}
+  document.title=L('title');
+  btn.textContent=lang==='ta'?'English':'தமிழ்';
+  btn.lang=lang==='ta'?'en':'ta';
+  btn.setAttribute('aria-label',lang==='ta'?'Read in English':'தமிழில் படிக்க / Read in Tamil');
+  const m=document.getElementById('music');if(m)document.getElementById('mlabel').textContent=L(m.getAttribute('aria-pressed')==='true'?'pause':'play');
+  try{localStorage.setItem('ha-lang',lang)}catch(e){}
+ };
+ btn.addEventListener('click',()=>set(h.lang==='ta'?'en':'ta'));
+ let start='en';
+ try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ha-lang')||'en'}catch(e){}
+ if(start==='ta')set('ta');
 }
 </script>
 </body>
