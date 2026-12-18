@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hithesh and Abbi's engagement invitation</title>
-<meta name="claude:search" content="An engagement invitation website for friends and family, opening with a brass kuthuvilakku lamp that lights up and a Tamil welcome, Anbudan azhaikkirom, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: a lamp that lights up, temple doors that open as you scroll, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
+<meta name="claude:search" content="An engagement invitation website for friends and family, opening with a brass kuthuvilakku lamp that lights up, in English or fully in Tamil, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: a lamp that lights up, a tap-to-reveal date card, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;700&family=Noto+Serif+Tamil:wght@500;600&display=swap" rel="stylesheet">
@@ -67,29 +67,18 @@ footer .mono svg{width:84px;height:84px;color:var(--gold2)}
 .abs{position:absolute;left:0;right:0;text-align:center}
 
 /* scene 1: the lamp is lit */
-#s1{background:radial-gradient(110% 70% at 50% 30%,var(--mid),var(--bg) 55%,var(--deep));z-index:6}
+#s1{pointer-events:none;background:radial-gradient(110% 70% at 50% 30%,var(--mid),var(--bg) 55%,var(--deep));z-index:6}
 #s1 .halo{position:absolute;left:50%;top:300px;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,96,.45),rgba(255,206,120,0) 65%)}
 #vil{position:absolute;left:50%;top:150px;width:200px;height:266px;margin-left:-100px;color:var(--gold)}
 #vil .gl{stroke-dasharray:1 1;stroke-dashoffset:1}
-#s1 .tamil{top:452px;white-space:nowrap;color:var(--jas);font:600 31px/1.35 "Noto Serif Tamil","Cormorant Garamond",serif}
+#s1 .tamil{top:448px;white-space:nowrap;color:var(--jas);font:italic 500 42px/1.3 "Cormorant Garamond",Georgia,serif}
+html[lang=ta] #s1 .tamil{font-size:31px;font-weight:600;top:452px}
 #s1 .mantra{top:512px;color:var(--gold2);font:italic 500 30px/1.2 "Cormorant Garamond",Georgia,serif}
 #s1 .sub{top:562px;color:var(--soft);font-size:17px;letter-spacing:.24em;text-transform:uppercase}
 .diya{position:absolute;bottom:120px;width:90px;height:90px}
 .diya.l{left:52px}.diya.r{right:52px}
 .dust{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#d9a441;box-shadow:0 0 6px 2px rgba(217,164,65,.35)}
 
-/* doors */
-#doors{z-index:5;display:flex;perspective:1400px}
-.door{flex:1;position:relative;background:radial-gradient(circle,rgba(168,119,42,.2) 0 2.5px,transparent 3.5px) 0 0/36px 36px,linear-gradient(135deg,#fffdf8,#f6ecd8 60%,#ecdcbc);border:6px solid #c9a159;box-shadow:inset 0 0 0 10px #fbf6ec,inset 0 0 0 12px #c9a159;backface-visibility:hidden}
-.door.l{transform-origin:0 50%;border-right-width:3px}
-.door.r{transform-origin:100% 50%;border-left-width:3px}
-.door::before{content:"";position:absolute;inset:14% 16% 10%;border:2px solid rgba(168,119,42,.55);border-radius:999px 999px 10px 10px}
-.door::after{content:"";position:absolute;top:calc(50% - 13px);width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f7dc95,#9a6a1e);box-shadow:0 0 0 4px rgba(168,119,42,.25)}
-.door.l::after{right:20px}.door.r::after{left:20px}
-.dtor{position:absolute;top:0;left:0;right:0;height:34px;z-index:2;background:radial-gradient(circle,#f08a1c 0 8px,#f9c23c 9px 10px,transparent 11px) 0 0/44px 30px,radial-gradient(ellipse 6px 14px at 50% 50%,#2f7a3a 98%,transparent) 22px 4px/44px 30px}
-.dtext{position:absolute;top:150px;left:0;right:0;z-index:2;text-align:center;color:var(--gold2);font:italic 500 40px/1.2 "Cormorant Garamond",Georgia,serif}
-.seal{position:absolute;left:50%;top:50%;z-index:2;width:170px;height:170px;margin:-85px 0 0 -85px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7dc95,#d9a441 45%,#8c5a14);color:#4a2f10;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(168,119,42,.25),0 10px 34px rgba(110,70,10,.3)}
-.seal svg{width:132px;height:132px}
 
 /* cream world */
 .kolam{position:absolute;left:0;width:100%;height:26px;background:var(--deep)}
@@ -101,9 +90,11 @@ footer .mono svg{width:84px;height:84px;color:var(--gold2)}
 .t3 .a{font:italic 500 34px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--gold2)}
 .t3 .b{font:italic 500 25px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--soft);margin-top:14px}
 .rings{color:var(--gold);width:90px;height:58px;margin:0 auto}
-#names{top:436px}
+#names{top:420px}
 #names .n{font:500 66px/1 "Cormorant Garamond",Georgia,serif;color:var(--jas)}
 #names .n small{font-size:.38em;color:var(--gold2);margin-left:.25em}
+#names .par{font:italic 500 21px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--soft);margin-top:6px}
+html[lang=ta] #names .par{font-size:18px;line-height:1.7}
 #names .amp{font:italic 500 40px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--gold);margin:6px 0}
 #names .rule{width:240px;height:18px;margin:22px auto 0}
 #names .kick{font:italic 500 24px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--soft);padding:0 50px;margin-top:22px}
@@ -116,13 +107,22 @@ footer .mono svg{width:84px;height:84px;color:var(--gold2)}
 #date .day{font:500 34px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--soft);margin-top:14px}
 #date .big{font:600 64px/1 "Cormorant Garamond",Georgia,serif;color:var(--jas);margin-top:4px}
 #date .time{font:500 26px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--gold2);margin-top:12px}
+#dwrap{position:relative;width:440px;margin:0 auto;padding:4px 0 6px}
+.reveal{position:absolute;inset:-6px 0;z-index:2;border:0;border-radius:20px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#4a2f10;background:linear-gradient(115deg,#d9a441,#f7dc95 30%,#c9952e 52%,#f3d58a 74%,#b9832a);background-size:260% 100%;animation:sheen 3.2s linear infinite;box-shadow:0 10px 26px rgba(138,90,20,.28),inset 0 0 0 2px rgba(255,253,248,.7),inset 0 0 0 7px rgba(168,119,42,.35);font:italic 600 27px/1.2 "Cormorant Garamond",Georgia,serif}
+.reveal svg{width:58px;height:58px;color:#5a3a12}
+.reveal:focus-visible{outline:3px solid var(--jas);outline-offset:4px}
+.reveal.open{pointer-events:none}
+@keyframes sheen{to{background-position:-260% 0}}
+html[lang=ta] .reveal{font-size:21px}
+.spk{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px;border-radius:50%;z-index:3;pointer-events:none}
 #date .div{width:200px;height:1px;background:var(--gold);opacity:.5;margin:26px auto}
 #date .pin{width:30px;height:30px;margin:0 auto 6px;color:var(--gold)}
 #date .venue{font:600 40px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--jas)}
 #date .city{color:var(--soft);font-size:20px;margin-top:4px}
 
 /* finale */
-#fin .tamil{font:600 30px/1.4 "Noto Serif Tamil","Cormorant Garamond",serif;color:var(--jas)}
+#fin .tamil{font:italic 500 36px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--jas)}
+html[lang=ta] #fin .tamil{font-size:30px;font-weight:600}
 #fin .line{text-wrap:balance;font:italic 500 32px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--gold2);padding:0 54px;margin-top:22px}
 #fin .mono{width:120px;height:120px;margin:44px auto 0;color:var(--gold2)}
 #fin .who{font:500 48px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--jas);margin-top:8px}
@@ -169,6 +169,11 @@ footer .mono svg{width:84px;height:84px;color:var(--gold2)}
 .count span{font-size:14px;color:var(--soft)}
 .done{margin-top:22px;font-size:22px;color:var(--gold2)}
 
+.parents{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;max-width:620px;margin:26px auto 0}
+#invite .parents p{margin:0;padding:14px 12px;border:1px solid var(--line);border-radius:14px;background:rgba(255,253,248,.7);font-size:16px}
+.parents b{display:block;font:600 26px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--jas)}
+.parents span{display:block;margin-top:4px;color:var(--soft)}
+html[lang=ta] .parents b{font-size:21px;line-height:1.5}
 /* language switch and Tamil typography */
 .lang{position:fixed;left:max(12px,env(safe-area-inset-left,0px));top:12px;z-index:21;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--gold);background:rgba(255,253,248,.9);color:var(--gold2);font:600 15px "Noto Serif Tamil",Mukta,sans-serif;cursor:pointer}
 .lang:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
@@ -187,7 +192,6 @@ html[lang=ta] #date .venue{font-size:30px;line-height:1.4}
 html[lang=ta] #fin .line{font-size:24px;line-height:1.6}
 html[lang=ta] #fin .who{font-size:36px;line-height:1.4}
 html[lang=ta] #fin .see{font-size:22px}
-html[lang=ta] .dtext{font-size:30px}
 html[lang=ta] #s1 .mantra{font-size:24px;top:518px}
 html[lang=ta] .hint{font-size:15px}
 html[lang=ta] #invite h2,html[lang=ta] #details h2{font-size:clamp(28px,4.4vw,44px);line-height:1.4}
@@ -238,14 +242,14 @@ html[lang=ta] footer .mono{font-size:26px}
   <div class="progress" id="prog"></div>
   <button class="lang" id="lang" lang="ta" aria-label="தமிழில் படிக்க / Read in Tamil">தமிழ்</button>
   <a class="skip" href="#invite" data-ta="விவரங்களுக்குச் செல்ல">Skip to details</a>
-<div class="stage" id="stage" role="img" aria-label="Animated invitation that plays as you scroll: a brass lamp is lit with the Tamil welcome Anbudan azhaikkirom, we invite you with love. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
+<div class="stage" id="stage" data-label="Animated invitation that plays as you scroll: a brass lamp is lit with the Tamil welcome Anbudan azhaikkirom, we invite you with love. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
 
- <!-- cream world, behind the doors -->
- <div class="layer" id="world" aria-hidden="true">
-  <div id="petals"></div>
-  <div id="hangs"></div>
+ <!-- the cream world the story plays in -->
+ <div class="layer" id="world">
+  <div aria-hidden="true" id="petals"></div>
+  <div aria-hidden="true" id="hangs"></div>
 
-  <div id="art">
+  <div aria-hidden="true" id="art">
    <svg viewBox="0 0 400 500" aria-hidden="true" data-label="Illustration of Hitheshvar, in glasses with a beard and an olive shirt, and Abbi, in a magenta silk saree, wearing garlands and holding hands with an engagement ring sparkling, under a temple arch with brass lamps on each side">
     <defs>
      <linearGradient id="archG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f1ddb6"/></linearGradient>
@@ -361,17 +365,22 @@ html[lang=ta] footer .mono{font-size:26px}
   <div class="abs" id="names">
    <svg class="rings" id="nrings"><use href="#rings"/></svg>
    <div class="n" id="n1" data-ta="ஹிதேஷ்வர்">Hitheshvar<small>R R</small></div>
+   <div class="par" id="p1" data-ta="ராஜ்குமார் – பிரபா தம்பதியரின் மகன்">Son of Rajkumar R &amp; Prabha R</div>
    <div class="amp" id="namp">&amp;</div>
    <div class="n" id="n2" data-ta="அபிராமி">Abbiraami<small>V R</small></div>
+   <div class="par" id="p2" data-ta="ராமபிரபா – வெள்ளப்பன் தம்பதியரின் மகள்">Daughter of Ramaprabha &amp; Vellappan</div>
    <svg class="rule" id="nrule" viewBox="0 0 260 18"><path d="M0 9H105M155 9H260" stroke="#a8772a" stroke-width="1"/><path d="M130 1L139 9L130 17L121 9Z" fill="#a8772a"/><circle cx="112" cy="9" r="2.5" fill="#a8772a"/><circle cx="148" cy="9" r="2.5" fill="#a8772a"/></svg>
   </div>
 
-  <svg id="rangoli" viewBox="0 0 320 320"></svg>
+  <svg aria-hidden="true" id="rangoli" viewBox="0 0 320 320"></svg>
   <div class="abs" id="date">
    <div class="eyebrow" id="d1" data-ta="நாள் குறித்துக்கொள்ளுங்கள்">Save the date</div>
-   <div class="day" id="d2" data-ta="திங்கட்கிழமை">Monday</div>
-   <div class="big" id="d3" data-ta="8 பிப்ரவரி 2027">8 February 2027</div>
-   <div class="time" id="d4" data-ta="காலை 9:00 முதல் 10:30 வரை">9:00 to 10:30 AM</div>
+   <div id="dwrap">
+    <div class="day" id="d2" data-ta="திங்கட்கிழமை">Monday</div>
+    <div class="big" id="d3" data-ta="8 பிப்ரவரி 2027">8 February 2027</div>
+    <div class="time" id="d4" data-ta="காலை 9:00 முதல் 10:30 வரை">9:00 to 10:30 AM</div>
+    <button class="reveal" id="reveal"><svg aria-hidden="true"><use href="#ha"/></svg><span data-ta="தேதியை அறியத் தட்டுங்கள்">Tap to reveal the date</span></button>
+   </div>
    <div class="div" id="d5"></div>
    <div id="d6">
     <svg class="pin" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
@@ -381,27 +390,19 @@ html[lang=ta] footer .mono{font-size:26px}
   </div>
 
   <div class="abs" id="fin" style="top:150px">
-   <div class="tamil" id="f1">நன்றி, வருக!</div>
+   <div class="tamil" id="f1" data-ta="நன்றி, வருக!">Thank you, do come!</div>
    <div class="line" id="f2" data-ta="தங்கள் வருகையும் ஆசியும் எங்கள் விழாவை நிறைவாக்கும்">Your presence and blessings would make the morning complete</div>
    <svg class="mono" id="f3"><use href="#ha"/></svg>
    <div class="who" id="f4" data-ta="ஹிதேஷ்வர் &amp; அபிராமி">Hitheshvar &amp; Abbiraami</div>
    <div class="when" id="f5" data-ta="திங்கள், 8 பிப்ரவரி 2027 · காலை 9:00&lt;br&gt;மேங்கோ மெடோஸ், சேலம்">Monday, 8 February 2027 · 9:00 AM<br>Mango Meadows, Salem</div>
    <div class="see" id="f6" data-ta="விவரங்களுக்குக் கீழே உருட்டுங்கள்">Scroll down for the details</div>
   </div>
-  <div id="shower"></div>
+  <div aria-hidden="true" id="shower"></div>
 
-  <svg class="kolam t"><rect width="100%" height="100%" fill="url(#kp)"/></svg>
-  <svg class="kolam b"><rect width="100%" height="100%" fill="url(#kp)"/></svg>
+  <svg aria-hidden="true" class="kolam t"><rect width="100%" height="100%" fill="url(#kp)"/></svg>
+  <svg aria-hidden="true" class="kolam b"><rect width="100%" height="100%" fill="url(#kp)"/></svg>
  </div>
 
- <!-- temple doors -->
- <div class="layer" id="doors" aria-hidden="true">
-  <div class="dtor"></div>
-  <div class="dtext" id="dtext" data-ta="உங்களுக்கு ஓர் அழைப்பு">You have an invitation</div>
-  <div class="door l" id="dl"></div>
-  <div class="door r" id="dr"></div>
-  <div class="seal" id="seal"><svg><use href="#ha"/></svg></div>
- </div>
 
  <!-- scene 1: the lamp is lit -->
  <div class="layer" id="s1" aria-hidden="true">
@@ -426,9 +427,8 @@ html[lang=ta] footer .mono{font-size:26px}
     <path class="lfl" d="M96 52 C100 45 100 39 96 32 C92 39 92 45 96 52Z" fill="#ffae33"/>
    </g>
   </svg>
-  <div class="abs tamil" id="tamil">அன்புடன் அழைக்கிறோம்</div>
-  <div class="abs mantra" id="mantra" data-ta="நிச்சயதார்த்த அழைப்பிதழ்">With love, we invite you</div>
-  <div class="abs sub" id="msub" data-ta="">An engagement invitation</div>
+  <div class="abs tamil" id="tamil" data-ta="அன்புடன் அழைக்கிறோம்">With love, we invite you</div>
+  <div class="abs mantra" id="mantra" data-ta="எங்கள் நிச்சயதார்த்த விழாவிற்கு">to celebrate our engagement</div>
   <div class="hint" id="hint"><span data-ta="திறக்க உருட்டுங்கள்">Scroll to open</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
   <svg class="diya l" viewBox="0 0 90 90" id="diyaL"></svg>
   <svg class="diya r" viewBox="0 0 90 90" id="diyaR"></svg>
@@ -444,6 +444,10 @@ html[lang=ta] footer .mono{font-size:26px}
  <div class="wrap">
   <h2 data-ta="அன்புடன் அழைக்கிறோம்">You're invited</h2>
   <p data-ta="எங்கள் குடும்பத்தினருடன் இணைந்து, நாங்கள் மோதிரம் மாற்றி புதிய வாழ்க்கையைத் தொடங்கும் இந்த இனிய காலையில் கலந்துகொள்ளுங்கள். உங்கள் வருகையும் ஆசியும் இந்நாளை நிறைவாக்கும்.">Please join us and our families as we exchange rings and begin a new chapter together. Your presence and blessings would make the morning complete.</p>
+  <div class="parents">
+   <p><b data-ta="ஹிதேஷ்வர்">Hitheshvar R R</b><span data-ta="ராஜ்குமார் – பிரபா தம்பதியரின் மகன்">son of Rajkumar R &amp; Prabha R</span></p>
+   <p><b data-ta="அபிராமி">Abbiraami V R</b><span data-ta="ராமபிரபா – வெள்ளப்பன் தம்பதியரின் மகள்">daughter of Ramaprabha &amp; Vellappan</span></p>
+  </div>
   <p class="date" style="margin-top:26px" data-ta="திங்கள், 8 பிப்ரவரி 2027">Monday, 8 February 2027</p>
    <div class="count" id="count" aria-live="off">
     <div><b id="d">–</b><span data-ta="நாட்கள்">days</span></div>
@@ -490,7 +494,7 @@ html[lang=ta] footer .mono{font-size:26px}
 <script>
 (()=>{
 const $=id=>document.getElementById(id);
-const END=34000;
+const END=32000;
 const INTRO=3600; // the lamp draws itself and is lit on load; scrolling plays the rest
 
 // fit the 540x960 stage to the screen: fill a phone's height (trimming a little off the sides), fit inside wider screens
@@ -500,7 +504,7 @@ addEventListener('resize',fit);fit();
 // timeline helper: scene animations are paused and driven by the scroll position;
 // looping ones (flames, lamps, petals) just keep playing
 const anims=[];
-const A=(el,kf,start,dur,o={})=>{if(typeof el==='string')el=$(el);const loop=o.it===Infinity;const a=el.animate(kf,{delay:loop&&start>0?0:start,duration:dur,easing:o.ease||'cubic-bezier(.2,.7,.2,1)',iterations:o.it||1,direction:o.dir||'normal',fill:o.fill||'both'});if(!loop){a.pause();anims.push(a)}return a};
+const A=(el,kf,start,dur,o={})=>{if(typeof el==='string')el=$(el);if(start>=6000)start-=2000;const loop=o.it===Infinity;const a=el.animate(kf,{delay:loop&&start>0?0:start,duration:dur,easing:o.ease||'cubic-bezier(.2,.7,.2,1)',iterations:o.it||1,direction:o.dir||'normal',fill:o.fill||'both'});if(!loop){a.pause();anims.push(a)}return a};
 const fade=(el,inAt,outAt,o={})=>{A(el,[{opacity:0,transform:o.from||'translateY(18px)',filter:'blur(6px)'},{opacity:1,transform:'none',filter:'blur(0)'}],inAt,o.d||900);if(outAt)A(el,[{opacity:1},{opacity:0}],outAt,o.od||600,{ease:'ease-in',fill:'forwards'})};
 const rnd=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(7);
 
@@ -521,7 +525,7 @@ A(document.querySelector('#vil circle'),[{opacity:0},{opacity:.22}],2200,800);
 A('vil',[{transform:'scale(.94)'},{transform:'scale(1.03)'}],0,5400,{ease:'ease-out'});
 A('halo',[{opacity:0,transform:'scale(.6)'},{opacity:1,transform:'scale(1)'}],300,2200);
 A('halo',[{opacity:1},{opacity:.7}],2500,1400,{it:Infinity,dir:'alternate',ease:'ease-in-out',fill:'forwards'});
-fade('tamil',2500,null,{d:1100});fade('mantra',2900,null,{d:1100});fade('msub',3400,null,{d:1000});
+fade('tamil',2500,null,{d:1100});fade('mantra',2900,null,{d:1100});
 const diya=`<ellipse cx="45" cy="74" rx="34" ry="8" fill="#6b3a12" opacity=".5"/><path d="M12 62 Q45 92 78 62 Q45 70 12 62Z" fill="#c9883a"/><path d="M12 62 Q45 70 78 62" fill="none" stroke="#f2c071" stroke-width="2"/><circle cx="45" cy="40" r="26" fill="#ffcf7a" opacity=".25" class="dglow"/><path class="dfl" d="M45 30 C53 42 52 56 45 60 C38 56 37 42 45 30Z" fill="#ffae33"/><path class="dfl" d="M45 42 C49 48 49 56 45 58 C41 56 41 48 45 42Z" fill="#fff1b8"/>`;
 ['diyaL','diyaR'].forEach((d,i)=>{$(d).innerHTML=diya;fade(d,200+i*250,null,{from:'scale(.8)',d:800});
  $(d).querySelectorAll('.dfl').forEach(f=>{f.style.transformBox='fill-box';f.style.transformOrigin='50% 100%';A(f,[{transform:'scale(1,1)'},{transform:'scale(.88,1.14)'},{transform:'scale(1.05,.95)'}],0,1300+i*200,{it:Infinity,dir:'alternate',ease:'ease-in-out'})})});
@@ -529,14 +533,6 @@ let du='';for(let i=0;i<26;i++)du+=`<i class="dust" style="left:${(4+rnd()*92).t
 $('dust').querySelectorAll('i').forEach(d=>{const dur=3500+rnd()*3000;A(d,[{transform:'translateY(0)',opacity:0},{opacity:.9,offset:.2},{transform:`translate(${(rnd()*60-30).toFixed(0)}px,-760px)`,opacity:0}],-rnd()*dur,dur,{it:Infinity,ease:'linear'})});
 A('s1',[{opacity:1},{opacity:0}],4700,800,{ease:'ease-in'});
 
-/* ---------- doors (5.4 to 8.4s) ---------- */
-A('seal',[{transform:'scale(1)',boxShadow:'0 0 0 8px rgba(168,119,42,.25),0 10px 34px rgba(110,70,10,.3)'},{transform:'scale(1.06)',boxShadow:'0 0 0 22px rgba(168,119,42,.1),0 10px 34px rgba(110,70,10,.3)'}],4800,700,{it:3,dir:'alternate',ease:'ease-in-out'});
-A('seal',[{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(1.3)'}],6800,450,{ease:'ease-in',fill:'forwards'});
-A('dtext',[{opacity:1},{opacity:0}],6700,400);
-A(document.querySelector('.dtor'),[{opacity:1},{opacity:0}],6800,400);
-A('dl',[{transform:'rotateY(0)'},{transform:'rotateY(-100deg)'}],7000,1600,{ease:'cubic-bezier(.65,0,.25,1)'});
-A('dr',[{transform:'rotateY(0)'},{transform:'rotateY(100deg)'}],7000,1600,{ease:'cubic-bezier(.65,0,.25,1)'});
-A('doors',[{opacity:1},{opacity:0}],8300,300);
 
 /* ---------- the couple (7.2 to 21s) ---------- */
 A('art',[{transform:'scale(1.12) translateY(30px)'},{transform:'scale(1) translateY(0)'}],7000,3200,{ease:'cubic-bezier(.3,.6,.2,1)'});
@@ -550,6 +546,7 @@ A('art',[{opacity:1},{opacity:0}],20600,700,{ease:'ease-in'});
 /* ---------- names (15 to 21s) ---------- */
 fade('nrings',15300,20500,{from:'scale(.4) rotate(-20deg)',d:1100});
 fade('n1',15900,20500,{from:'translateX(-40px)',d:1200});
+fade('p1',16500,20500,{d:900});fade('p2',17700,20500,{d:900});
 fade('namp',16600,20500,{from:'scale(.5)'});
 fade('n2',17100,20500,{from:'translateX(40px)',d:1200});
 A('nrule',[{opacity:0,transform:'scaleX(0)'},{opacity:1,transform:'scaleX(1)'}],18000,900);A('nrule',[{opacity:1},{opacity:0}],20500,600,{fill:'forwards'});
@@ -567,6 +564,7 @@ R.querySelectorAll('.dot').forEach((d,i)=>A(d,[{opacity:0},{opacity:1}],22800+i*
 A(R,[{transform:'rotate(0)'},{transform:'rotate(25deg)'}],21000,6600,{ease:'linear'});
 A(R,[{opacity:1},{opacity:0}],27300,600,{ease:'ease-in'});
 ['d1','d2','d3','d4','d6'].forEach((d,i)=>fade(d,21500+i*650,27300));
+fade('reveal',22100,27300,{from:'scale(.9)',d:800});
 A('d5',[{opacity:0,transform:'scaleX(0)'},{opacity:.5,transform:'scaleX(1)'}],23900,800);A('d5',[{opacity:.5},{opacity:0}],27300,600,{fill:'forwards'});
 
 /* ---------- finale (27.8 to 34s) ---------- */
@@ -589,6 +587,22 @@ rain('shower',70,28000,34000,true);
 
 fade('hint',3000,4000,{d:700,od:500});
 
+/* ---------- tap to reveal the date ---------- */
+let revealed=false;
+const reveal=()=>{
+ if(revealed)return;revealed=true;
+ const r=$('reveal');r.classList.add('open');
+ const a=r.animate([{transform:'scale(1)',opacity:1},{transform:'scale(1.06)',opacity:1,offset:.25},{transform:'translateY(-26px) scale(.86)',opacity:0}],{duration:750,easing:'ease-in',fill:'forwards'});a.id='rv';
+ setTimeout(()=>{r.hidden=true},800);
+ const b=$('d3').animate([{transform:'scale(.9)',textShadow:'0 0 0 rgba(255,190,80,0)'},{transform:'scale(1.08)',textShadow:'0 0 22px rgba(255,190,80,.9)',offset:.5},{transform:'scale(1)',textShadow:'0 0 0 rgba(255,190,80,0)'}],{duration:1300,delay:250,easing:'ease-out'});b.id='rv';
+ const cols=['#f9c23c','#e8456a','#f08a1c','#d9a441','#c21f7a','#fff2b0'];
+ for(let i=0;i<46;i++){const s=document.createElement('i');s.className='spk';s.style.background=cols[i%6];$('dwrap').appendChild(s);
+  const ang=Math.random()*Math.PI*2,d=90+Math.random()*170;
+  const k=s.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${Math.cos(ang)*d}px,${Math.sin(ang)*d*.7}px) scale(.3)`,opacity:0}],{duration:900+Math.random()*700,delay:150,easing:'cubic-bezier(.2,.7,.3,1)',fill:'both'});k.id='rv';k.onfinish=()=>s.remove()}
+};
+$('reveal').addEventListener('click',reveal);
+window.revealDate=reveal;
+
 /* ---------- scroll clock ---------- */
 const seek=ms=>{for(const a of anims)a.currentTime=ms};
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -607,6 +621,7 @@ const frame=()=>{
  cur=cur<0||reduced?t:cur+(t-cur)*.14;
  if(Math.abs(t-cur)<1)cur=t;
  seek(cur);
+ if(cur>23500&&!revealed)reveal();
  raf=cur===t&&performance.now()-t0>INTRO?0:requestAnimationFrame(frame);
 };
 const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
