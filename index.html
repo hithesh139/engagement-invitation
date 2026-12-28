@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hitheshvar and Abbiraami under a temple arch, with the engagement date 8 February 2027">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Hithesh and Abbi's engagement invitation</title>
 <meta name="claude:search" content="An engagement invitation website for friends and family, opening with a brass kuthuvilakku lamp that lights up, in English or fully in Tamil, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: a lamp that lights up, a tap-to-reveal date card, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -182,6 +182,8 @@ html[lang=ta] #fin .tamil{font-size:30px;font-weight:600}
 .count span{font-size:14px;color:var(--soft)}
 .done{margin-top:22px;font-size:22px;color:var(--gold2)}
 
+.signoff{font:italic 500 24px/1.4 "Cormorant Garamond",Georgia,serif;color:var(--gold2);margin:22px 0 0!important}
+html[lang=ta] .signoff{font-size:19px;line-height:1.7}
 .parents{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;max-width:620px;margin:26px auto 0}
 #invite .parents p{margin:0;padding:14px 12px;border:1px solid var(--line);border-radius:14px;background:rgba(255,253,248,.7);font-size:16px}
 .parents b{display:block;font:600 26px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--jas)}
@@ -371,8 +373,8 @@ html[lang=ta] footer .mono{font-size:26px}
   </div>
 
   <div class="abs t3" id="t3">
-   <div class="a" data-ta="எங்கள் குடும்பத்தினரின் ஆசியுடன்">With the blessings of our families</div>
-   <div class="b" data-ta="நிச்சயதார்த்த விழாவிற்கு உங்களை மகிழ்வுடன் அழைக்கிறோம்">we joyfully invite you to celebrate the engagement of</div>
+   <div class="a" id="t3a" data-ta="எங்கள் குடும்பத்தினரின் ஆசியுடன்">With the blessings of our families</div>
+   <div class="b" id="t3b" data-ta="நிச்சயதார்த்த விழாவிற்கு உங்களை மகிழ்வுடன் அழைக்கிறோம்">we joyfully invite you to celebrate the engagement of</div>
   </div>
 
   <div class="abs" id="names">
@@ -456,11 +458,12 @@ html[lang=ta] footer .mono{font-size:26px}
 <section id="invite" class="band">
  <div class="wrap">
   <h2 data-ta="அன்புடன் அழைக்கிறோம்">You're invited</h2>
-  <p data-ta="எங்கள் குடும்பத்தினருடன் இணைந்து, நாங்கள் மோதிரம் மாற்றி புதிய வாழ்க்கையைத் தொடங்கும் இந்த இனிய காலையில் கலந்துகொள்ளுங்கள். உங்கள் வருகையும் ஆசியும் இந்நாளை நிறைவாக்கும்.">Please join us and our families as we exchange rings and begin a new chapter together. Your presence and blessings would make the morning complete.</p>
-  <div class="parents">
+  <p id="invp" data-ta="எங்கள் குடும்பத்தினருடன் இணைந்து, நாங்கள் மோதிரம் மாற்றி புதிய வாழ்க்கையைத் தொடங்கும் இந்த இனிய காலையில் கலந்துகொள்ளுங்கள். உங்கள் வருகையும் ஆசியும் இந்நாளை நிறைவாக்கும்.">Please join us and our families as we exchange rings and begin a new chapter together. Your presence and blessings would make the morning complete.</p>
+  <div class="parents" id="parents">
    <p><b data-ta="ஹீத்திஸ்வர் R R">Hitheshvar R R</b><span data-ta="ராஜ்குமார் R – பிரபா R தம்பதியரின் மகன்">son of Rajkumar R &amp; Prabha R</span></p>
    <p><b data-ta="அபிராமி V R">Abbiraami V R</b><span data-ta="வெள்ளப்பன் – ராமபிரபா தம்பதியரின் மகள்">daughter of Vellappan &amp; Ramaprabha</span></p>
   </div>
+  <p class="signoff" id="signoff" hidden></p>
   <p class="date" style="margin-top:26px" data-ta="திங்கள், 8 பிப்ரவரி 2027">Monday, 8 February 2027</p>
    <div class="count" id="count" aria-live="off">
     <div><b id="d">–</b><span data-ta="நாட்கள்">days</span></div>
@@ -484,7 +487,7 @@ html[lang=ta] footer .mono{font-size:26px}
     <p class="big" data-ta="திங்கள், 8 பிப்ரவரி 2027">Monday, 8 February 2027</p>
     <p class="sub" data-ta="காலை 9:00 முதல் 10:30 வரை">9:00 to 10:30 AM</p>
     <a class="go ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Engagement%20of%20Hitheshvar%20R%20R%20%26%20Abbiraami%20V%20R&amp;dates=20270208T033000Z%2F20270208T050000Z&amp;location=Mango%20Meadows%2C%20Salem&amp;details=Engagement%20ceremony%2C%209%3A00%20to%2010%3A30%20AM" target="_blank" rel="noopener" data-ta="கூகுள் காலெண்டரில் சேர்க்க">Add to Google Calendar</a>
-    <a class="go ghost cal2" href="engagement.ics" download="Hitheshvar-Abbiraami-engagement.ics" data-ta="ஐபோன் காலெண்டரில் சேர்க்க">Add to iPhone or other calendar</a>
+    <a class="go ghost cal2" href="/engagement.ics" download="Hitheshvar-Abbiraami-engagement.ics" data-ta="ஐபோன் காலெண்டரில் சேர்க்க">Add to iPhone or other calendar</a>
    </div>
    <div class="card">
     <h3 data-ta="எங்கே">Where</h3>
@@ -673,13 +676,47 @@ seek(0);kick();
  });
 
  // the song from our invite video, off until tapped
- const song=new Audio('music.m4a');song.loop=true;song.preload='none';let playing=false;
+ const song=new Audio('/music.m4a');song.loop=true;song.preload='none';let playing=false;
  const show=()=>{el('music').setAttribute('aria-pressed',String(playing));el('mlabel').textContent=window.L?L(playing?'pause':'play'):(playing?'Pause music':'Play music')};
  el('music').addEventListener('click',()=>{
   if(playing){song.pause();playing=false;show();return}
   song.play().then(()=>{playing=true;show()}).catch(()=>{el('mlabel').textContent=window.L&&document.documentElement.lang==='ta'?'இசை கிடைக்கவில்லை':'Music unavailable'});
  });
  song.addEventListener('pause',()=>{if(playing){playing=false;show()}});
+}
+</script>
+<script>
+{
+ // Two parents' versions of the same invite: /abbiraami (from Abbiraami's parents) and /hitheshvar (from Hitheshvar's parents).
+ // The default page is from the couple. This runs before the language switch so both languages follow it.
+ const q=new URLSearchParams(location.search).get('from')||'';
+ const path=location.pathname.toLowerCase();
+ const side=/abbi/.test(path)||/^(abbi|abbiraami|bride)$/.test(q)?'bride':/hithe/.test(path)||/^(hithesh|hitheshvar|groom)$/.test(q)?'groom':'';
+ if(side){
+  const G={en:'Rajkumar R &amp; Prabha R',ta:'ராஜ்குமார் R – பிரபா R'},B={en:'Vellappan &amp; Ramaprabha',ta:'வெள்ளப்பன் – ராமபிரபா'};
+  const P=side==='bride'?B:G,child=side==='bride'?{en:'daughter',ta:'மகளின்'}:{en:'son',ta:'மகனின்'};
+  const T={
+   mantra:[`to the engagement of our ${child.en}`,`எங்கள் ${child.ta} நிச்சயதார்த்த விழாவிற்கு`],
+   t3a:[P.en,P.ta],
+   t3b:[`joyfully invite you to the engagement of their ${child.en}`,`தம்பதியர் தங்கள் ${child.ta} நிச்சயதார்த்த விழாவிற்கு உங்களை அன்புடன் அழைக்கின்றனர்`],
+   invp:[side==='bride'
+     ?'Vellappan &amp; Ramaprabha warmly invite you to the engagement of their daughter Abbiraami V R with Hitheshvar R R, son of Rajkumar R &amp; Prabha R. Your presence and blessings would make the morning complete.'
+     :'Rajkumar R &amp; Prabha R warmly invite you to the engagement of their son Hitheshvar R R with Abbiraami V R, daughter of Vellappan &amp; Ramaprabha. Your presence and blessings would make the morning complete.',
+    side==='bride'
+     ?'வெள்ளப்பன் – ராமபிரபா தம்பதியர், தங்கள் மகள் அபிராமி V R மற்றும் ராஜ்குமார் R – பிரபா R தம்பதியரின் மகன் ஹீத்திஸ்வர் R R ஆகியோரின் நிச்சயதார்த்த விழாவிற்குத் தங்களை அன்புடன் அழைக்கின்றனர். தங்கள் வருகையும் ஆசியும் இந்நாளை நிறைவாக்கும்.'
+     :'ராஜ்குமார் R – பிரபா R தம்பதியர், தங்கள் மகன் ஹீத்திஸ்வர் R R மற்றும் வெள்ளப்பன் – ராமபிரபா தம்பதியரின் மகள் அபிராமி V R ஆகியோரின் நிச்சயதார்த்த விழாவிற்குத் தங்களை அன்புடன் அழைக்கின்றனர். தங்கள் வருகையும் ஆசியும் இந்நாளை நிறைவாக்கும்.'],
+   signoff:[`With love, ${P.en}`,`அன்புடன், ${P.ta}`]
+  };
+  for(const [id,[en,ta]] of Object.entries(T)){const e=document.getElementById(id);e.innerHTML=en;e.dataset.ta=ta}
+  document.getElementById('signoff').hidden=false;
+  if(side==='bride'){
+   // the family's own child comes first
+   const swap=(a,b)=>{a=document.getElementById(a);b=document.getElementById(b);[a.innerHTML,b.innerHTML]=[b.innerHTML,a.innerHTML];[a.dataset.ta,b.dataset.ta]=[b.dataset.ta,a.dataset.ta]};
+   swap('n1','n2');swap('p1','p2');
+   const pc=document.getElementById('parents');pc.insertBefore(pc.lastElementChild,pc.firstElementChild);
+   for(const id of ['f4','fnames']){const e=document.getElementById(id);e.innerHTML='Abbiraami &amp; Hitheshvar';e.dataset.ta='அபிராமி &amp; ஹீத்திஸ்வர்'}
+  }
+ }
 }
 </script>
 <script>
