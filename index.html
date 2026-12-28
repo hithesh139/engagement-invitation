@@ -733,7 +733,7 @@ seek(0);kick();
  // The default page is from the couple. This runs before the language switch so both languages follow it.
  const q=new URLSearchParams(location.search).get('from')||'';
  const path=location.pathname.toLowerCase();
- const side=/abbi/.test(path)||/^(abbi|abbiraami|bride)$/.test(q)?'bride':/hithe/.test(path)||/^(hithesh|hitheshvar|groom)$/.test(q)?'groom':'';
+ const side=/abbi/.test(path)||/^(abbi|abbiraami|bride)$/.test(q)?'bride':/hithe|hithu/.test(path)||/^(hithesh|hitheshvar|groom)$/.test(q)?'groom':'';
  if(side){
   const G={en:'Rajkumar R &amp; Prabha R',ta:'ராஜ்குமார் R – பிரபா R'},B={en:'Velappan C &amp; Ramaprabha R',ta:'வேலப்பன் C – இரமாபிரபா R'};
   const P=side==='bride'?B:G,child=side==='bride'?{en:'daughter',ta:'மகளின்'}:{en:'son',ta:'மகனின்'};

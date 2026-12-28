@@ -1,8 +1,52 @@
 {
   "rewrites": [
-    { "source": "/abbiraami", "destination": "/index.html" },
-    { "source": "/abbiraami/", "destination": "/index.html" },
-    { "source": "/hitheshvar", "destination": "/index.html" },
-    { "source": "/hitheshvar/", "destination": "/index.html" }
+    {
+      "source": "/abbiraami",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/abbiraami/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hitheshvar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hitheshvar/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagement/abbi",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagement/abbi/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagement/hithu",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagement/hithu/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagment/abbi",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagment/abbi/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagment/hithu",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/engagment/hithu/",
+      "destination": "/index.html"
+    }
   ]
 }
