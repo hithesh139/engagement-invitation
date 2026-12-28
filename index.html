@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Hithesh and Abbi's engagement invitation</title>
-<meta name="claude:search" content="An engagement invitation website for friends and family, opening with a brass kuthuvilakku lamp that lights up, in English or fully in Tamil, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: a lamp that lights up, a tap-to-reveal date card, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
+<meta name="claude:search" content="An engagement invitation website for friends and family, opening with a line drawing of Lord Murugan between two lit lamps, in English or fully in Tamil, with an animated illustration of a bride in a magenta silk saree and a bearded groom in glasses wearing garlands and holding hands as an engagement ring sparkles, under a temple arch with brass lamps hanging from the ceiling. Soft cream, ivory and gold with marigold garlands and kolam borders, in an elegant South Indian style, with an interlocked rings monogram. Plays as a scroll-driven story: a lamp that lights up, a tap-to-reveal date card, the couple walking in, names, and a rangoli that draws itself behind the date, a petal shower guests can send as blessings, an optional soft music toggle and an add to calendar link. Shows the date, time, venue with directions and a countdown. Also known as an e-invite or save the date.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;700&family=Noto+Serif+Tamil:wght@500;600&display=swap" rel="stylesheet">
@@ -86,7 +86,7 @@ footer .mono svg{width:84px;height:84px;color:var(--gold2)}
 /* scene 1: the lamp is lit */
 #s1{pointer-events:none;background:radial-gradient(110% 70% at 50% 30%,var(--mid),var(--bg) 55%,var(--deep));z-index:6}
 #s1 .halo{position:absolute;left:50%;top:300px;width:440px;height:440px;margin:-220px 0 0 -220px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,96,.45),rgba(255,206,120,0) 65%)}
-#vil{position:absolute;left:50%;top:150px;width:200px;height:266px;margin-left:-100px;color:var(--gold)}
+#vil{position:absolute;left:50%;top:130px;width:220px;height:293px;margin-left:-110px;color:var(--gold)}
 #vil .gl{stroke-dasharray:1 1;stroke-dashoffset:1}
 #s1 .tamil{top:448px;white-space:nowrap;color:var(--jas);font:italic 500 42px/1.3 "Cormorant Garamond",Georgia,serif}
 html[lang=ta] #s1 .tamil{font-size:31px;font-weight:600;top:452px}
@@ -264,7 +264,7 @@ html[lang=ta] footer .mono{font-size:26px}
   <div class="progress" id="prog"></div>
   <button class="lang" id="lang" lang="ta" aria-label="தமிழில் படிக்க / Read in Tamil">தமிழ்</button>
   <a class="skip" href="#invite" data-ta="விவரங்களுக்குச் செல்ல">Skip to details</a>
-<div class="stage" id="stage" data-label="Animated invitation that plays as you scroll: a brass lamp is lit with the Tamil welcome Anbudan azhaikkirom, we invite you with love. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
+<div class="stage" id="stage" data-label="Animated invitation that plays as you scroll: Lord Murugan appears between two lit lamps with the Tamil welcome Anbudan azhaikkirom, we invite you with love. Temple doors open on Hitheshvar and Abbiraami in garlands, holding hands under a temple arch. With the blessings of our families, we joyfully invite you to celebrate the engagement of Hitheshvar R R and Abbiraami V R on Monday, 8 February 2027, 9:00 to 10:30 AM, at Mango Meadows, Salem.">
 
  <!-- the cream world the story plays in -->
  <div class="layer" id="world">
@@ -430,23 +430,29 @@ html[lang=ta] footer .mono{font-size:26px}
  <div class="layer" id="s1" aria-hidden="true">
   <div class="halo" id="halo"></div>
   <div id="dust"></div>
-  <svg id="vil" viewBox="0 0 120 160">
-   <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path class="gl" pathLength="1" d="M24 152 H96"/>
-    <path class="gl" pathLength="1" d="M32 150 Q60 132 88 150"/>
-    <path class="gl" pathLength="1" d="M56 138 V70 M64 138 V70"/>
-    <path class="gl" pathLength="1" d="M48 118 Q60 110 72 118 Q60 126 48 118Z"/>
-    <path class="gl" pathLength="1" d="M50 94 Q60 87 70 94 Q60 101 50 94Z"/>
-    <path class="gl" pathLength="1" d="M18 62 Q60 86 102 62 L94 54 H26 Z"/>
-    <path class="gl" pathLength="1" d="M50 54 Q60 34 70 54"/>
-    <path class="gl" pathLength="1" d="M60 36 Q54 26 60 12 Q66 26 60 36"/>
+  <svg id="vil" viewBox="0 0 120 160" data-label="Line drawing of Lord Murugan holding his vel, standing in a temple arch between two lit lamps">
+   <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="gl" pathLength="1" d="M16 150 V66 Q16 16 60 12 Q104 16 104 66 V150"/>
+    <path class="gl" pathLength="1" d="M22 150 H98 M32 150 Q60 138 88 150"/>
+    <path class="gl" pathLength="1" d="M50 43 L51 29 L55 25 L60 13 L65 25 L69 29 L70 43 Z M52 33 H68"/>
+    <path class="gl" pathLength="1" d="M52 43 Q52 58 60 59 Q68 58 68 43 M55 48 Q56.5 49.6 58 48 M62 48 Q63.5 49.6 65 48"/>
+    <path class="gl" pathLength="1" d="M57 60 V63 M63 60 V63 M43 70 Q60 61 77 70"/>
+    <path class="gl" pathLength="1" d="M50 66 Q60 79 70 66 M53 67 Q60 85 67 67"/>
+    <path class="gl" pathLength="1" d="M44 70 Q46 88 49 102 M76 70 Q74 88 71 102"/>
+    <path class="gl" pathLength="1" d="M48 102 Q60 107 72 102 M52 69 Q62 84 71 100"/>
+    <path class="gl" pathLength="1" d="M49 103 L44 136 Q60 140 76 136 L71 103 M60 106 V138"/>
+    <path class="gl" pathLength="1" d="M46 138 L44 144 H56 M74 138 L76 144 H64"/>
+    <path class="gl" pathLength="1" d="M76 71 Q86 78 86 91"/>
+    <path class="gl" pathLength="1" d="M88 142 V40"/>
+    <path class="gl" pathLength="1" d="M88 40 Q80 30 88 14 Q96 30 88 40 Z"/>
+    <path class="gl" pathLength="1" d="M44 71 Q37 86 42 100 M39 100 Q41 109 46 101"/>
+    <path class="gl" pathLength="1" d="M19 138 Q26 146 33 138 Z M90 138 Q97 146 104 138 Z"/>
    </g>
    <g class="lit">
-    <circle cx="60" cy="44" r="40" fill="#ffd27a" opacity=".22"/>
-    <path class="lfl" d="M24 52 C28 45 28 39 24 32 C20 39 20 45 24 52Z" fill="#ffae33"/>
-    <path class="lfl" d="M42 53 C46 46 46 40 42 33 C38 40 38 46 42 53Z" fill="#ffae33"/>
-    <path class="lfl" d="M78 53 C82 46 82 40 78 33 C74 40 74 46 78 53Z" fill="#ffae33"/>
-    <path class="lfl" d="M96 52 C100 45 100 39 96 32 C92 39 92 45 96 52Z" fill="#ffae33"/>
+    <circle cx="60" cy="40" r="34" fill="#ffd27a" opacity=".22"/>
+    <path class="lfl" d="M26 137 C30 130 30 124 26 117 C22 124 22 130 26 137Z" fill="#ffae33"/>
+    <path class="lfl" d="M97 137 C101 130 101 124 97 117 C93 124 93 130 97 137Z" fill="#ffae33"/>
+    <circle cx="60" cy="44.6" r="1.3" fill="#c21f7a"/><circle cx="51" cy="50" r="1.8" fill="#d9a441"/><circle cx="69" cy="50" r="1.8" fill="#d9a441"/><circle cx="103.7" cy="50.5" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="97.2" cy="36.6" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="87.0" cy="25.5" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="74.2" cy="18.4" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="60.0" cy="16.0" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="45.8" cy="18.4" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="33.0" cy="25.5" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="22.8" cy="36.6" r="1.3" fill="#d9a441" opacity=".8"/><circle cx="16.3" cy="50.5" r="1.3" fill="#d9a441" opacity=".8"/>
    </g>
   </svg>
   <div class="abs tamil" id="tamil" data-ta="அன்புடன் அழைக்கிறோம்">With love, we invite you</div>
@@ -547,8 +553,8 @@ $('lampL').innerHTML=lamp;$('lampR').innerHTML=lamp;
 let ap='';for(let i=0;i<14;i++){const x=50+((i*53)%300);ap+=`<ellipse class="petalsvg" cx="${x}" cy="0" rx="4" ry="2.4" fill="${['#e8456a','#f6b7c8','#f08a1c','#e8456a','#d9a441'][i%5]}" opacity=".85" style="animation-duration:${(7+(i*37)%6).toFixed(1)}s;animation-delay:${(-(i*1.3)).toFixed(1)}s"/>`}
 $('apetals').innerHTML=ap;
 
-/* ---------- scene 1: the kuthuvilakku is lit (0 to 5.4s) ---------- */
-document.querySelectorAll('#vil .gl').forEach((p,i)=>A(p,[{strokeDashoffset:1},{strokeDashoffset:0}],300+i*140,1300,{ease:'ease-in-out'}));
+/* ---------- scene 1: Murugan with two lit lamps (0 to 5.4s) ---------- */
+document.querySelectorAll('#vil .gl').forEach((p,i)=>A(p,[{strokeDashoffset:1},{strokeDashoffset:0}],300+i*110,1300,{ease:'ease-in-out'}));
 document.querySelectorAll('#vil .lfl').forEach((f,i)=>{f.style.transformBox='fill-box';f.style.transformOrigin='50% 100%';A(f,[{opacity:0,transform:'scale(.2)'},{opacity:1,transform:'scale(1)'}],2000+i*150,500);A(f,[{scale:'1 1'},{scale:'.9 1.12'},{scale:'1.05 .95'}],0,1200+i*170,{it:Infinity,dir:'alternate',ease:'ease-in-out'})});
 A(document.querySelector('#vil circle'),[{opacity:0},{opacity:.22}],2200,800);
 A('vil',[{transform:'scale(.94)'},{transform:'scale(1.03)'}],0,5400,{ease:'ease-out'});
