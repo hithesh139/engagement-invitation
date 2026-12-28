@@ -50,7 +50,11 @@ svg{display:block}
 .go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:16px;padding:0 22px;border-radius:999px;background:var(--gold2);color:#fffdf8;font-weight:700;text-decoration:none}
 .go:hover{background:#6f4710}
 .ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
-.cal2{margin-top:10px}
+.calmenu{display:grid;gap:8px;max-width:280px;margin:12px auto 0}
+.calmenu[hidden]{display:none}
+#calbtn{font:inherit;font-weight:700;cursor:pointer}
+.calmenu a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:#fffdf8;color:var(--gold2);font-weight:600;text-decoration:none}
+.calmenu a:hover{background:rgba(168,119,42,.12)}
 .ghost:hover{background:rgba(168,119,42,.12)}
 
 footer{background:var(--deep);text-align:center;color:var(--soft);font-size:15px}
@@ -489,8 +493,13 @@ html[lang=ta] footer .mono{font-size:26px}
     <h3 data-ta="எப்போது">When</h3>
     <p class="big" data-ta="திங்கள், 8 பிப்ரவரி 2027">Monday, 8 February 2027</p>
     <p class="sub" data-ta="காலை 9:00 முதல் 10:30 வரை">9:00 to 10:30 AM</p>
-    <a class="go ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Engagement%20of%20Hitheshvar%20R%20R%20%26%20Abbiraami%20V%20R&amp;dates=20270208T033000Z%2F20270208T050000Z&amp;location=Mango%20Meadows%2C%20Salem&amp;details=Engagement%20ceremony%2C%209%3A00%20to%2010%3A30%20AM" target="_blank" rel="noopener" data-ta="கூகுள் காலெண்டரில் சேர்க்க">Add to Google Calendar</a>
-    <a class="go ghost cal2" href="/engagement.ics" download="Hitheshvar-Abbiraami-engagement.ics" data-ta="ஐபோன் காலெண்டரில் சேர்க்க">Add to iPhone or other calendar</a>
+    <button class="go ghost" id="calbtn" type="button" aria-expanded="false" aria-controls="calmenu" data-ta="காலெண்டரில் சேர்க்க">Add to calendar</button>
+    <div class="calmenu" id="calmenu" hidden>
+     <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Engagement%20of%20Hitheshvar%20R%20R%20%26%20Abbiraami%20V%20R&amp;dates=20270208T033000Z%2F20270208T050000Z&amp;location=Mango%20Meadows%2C%20Salem&amp;details=Engagement%20ceremony%2C%209%3A00%20to%2010%3A30%20AM" target="_blank" rel="noopener" data-ta="கூகுள் காலெண்டர்">Google Calendar</a>
+     <a href="/engagement.ics" download="Hitheshvar-Abbiraami-engagement.ics" data-ta="ஆப்பிள் காலெண்டர்">Apple Calendar (iPhone, Mac)</a>
+     <a href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Engagement%20of%20Hitheshvar%20R%20R%20%26%20Abbiraami%20V%20R&amp;startdt=2027-02-08T03%3A30%3A00Z&amp;enddt=2027-02-08T05%3A00%3A00Z&amp;location=Mango%20Meadows%2C%20Salem" target="_blank" rel="noopener" data-ta="அவுட்லுக்">Outlook</a>
+     <a href="/engagement.ics" download="Hitheshvar-Abbiraami-engagement.ics" data-ta="மற்றவை (.ics கோப்பு)">Other (download .ics file)</a>
+    </div>
    </div>
    <div class="card">
     <h3 data-ta="எங்கே">Where</h3>
@@ -741,6 +750,11 @@ seek(0);kick();
  try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ha-lang')||'en'}catch(e){}
  if(start==='ta')set('ta');
 }
+</script>
+<script>
+{const b=document.getElementById('calbtn'),m=document.getElementById('calmenu');
+ b.addEventListener('click',()=>{const o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',String(o))});
+ m.addEventListener('click',e=>{if(e.target.closest('a')){m.hidden=true;b.setAttribute('aria-expanded','false')}});}
 </script>
 </body>
 </html>
