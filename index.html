@@ -211,6 +211,8 @@ html[lang=ta] #s1 .mantra{font-size:24px;top:518px}
 html[lang=ta] .hint{font-size:15px}
 html[lang=ta] #invite h2,html[lang=ta] #details h2{font-size:clamp(28px,4.4vw,44px);line-height:1.4}
 html[lang=ta] #invite p{font-size:17px;line-height:1.9}
+#invite #invp{font-size:clamp(20px,2.2vw,23px);line-height:1.7}
+html[lang=ta] #invite #invp{font-size:clamp(19px,2vw,21px);line-height:1.9}
 html[lang=ta] #invite .date{font-size:clamp(21px,2.6vw,27px);line-height:1.5}
 html[lang=ta] .card h3{font-size:24px}
 html[lang=ta] .big{font-size:21px;line-height:1.5}
@@ -700,13 +702,11 @@ seek(0);kick();
    mantra:[`to the engagement of our ${child.en}`,`எங்கள் ${child.ta} நிச்சயதார்த்த விழாவிற்கு`],
    t3a:['With the blessings of our elders','பெரியோர்களின் ஆசியுடன்'],
    t3b:['we celebrate the engagement of','இனிதே இணையும் இருவர்'],
-   invp:['Please join us on this happy morning and bless the couple as they begin a new chapter together.','இந்த இனிய காலைப் பொழுதில் தாங்கள் வருகை தந்து, புதிய வாழ்வைத் தொடங்கும் இருவரையும் வாழ்த்த அன்புடன் வேண்டுகிறோம்.'],
-   [side==='bride'?'p2':'p1']:[`Our ${child.en}`,`எங்கள் ${side==='bride'?'மகள்':'மகன்'}`],
+   invp:[(side==='bride'?'We warmly invite you and your family to the engagement of Abbiraami and Hitheshvar.':'We warmly invite you and your family to the engagement of Hitheshvar and Abbiraami.')+' Please join us as they exchange rings and begin a new chapter together, and bless them on this happy morning.',(side==='bride'?'அபிராமி – ஹீத்திஸ்வர்':'ஹீத்திஸ்வர் – அபிராமி')+' நிச்சயதார்த்த விழாவிற்குத் தங்களைக் குடும்பத்துடன் அன்புடன் அழைக்கிறோம். இருவரும் மோதிரம் மாற்றிப் புதிய வாழ்வைத் தொடங்கும் இந்த இனிய காலைப் பொழுதில் தாங்கள் வருகை தந்து வாழ்த்த வேண்டுகிறோம்.'],
    signoff:[`With love, ${P.en}`,`அன்புடன், ${P.ta}`]
   };
   for(const [id,[en,ta]] of Object.entries(T)){const e=document.getElementById(id);e.innerHTML=en;e.dataset.ta=ta}
   document.getElementById('signoff').hidden=false;
-  {const c=document.getElementById('parents').children[side==='bride'?1:0].querySelector('span');c.innerHTML=`our ${child.en}`;c.dataset.ta=`எங்கள் ${side==='bride'?'மகள்':'மகன்'}`}
   if(side==='bride'){
    // the family's own child comes first
    const swap=(a,b)=>{a=document.getElementById(a);b=document.getElementById(b);[a.innerHTML,b.innerHTML]=[b.innerHTML,a.innerHTML];[a.dataset.ta,b.dataset.ta]=[b.dataset.ta,a.dataset.ta]};
