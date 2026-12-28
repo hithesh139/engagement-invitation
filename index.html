@@ -125,11 +125,12 @@ html[lang=ta] #names .par{font-size:18px;line-height:1.7}
 #date .big{font:600 64px/1 "Cormorant Garamond",Georgia,serif;color:var(--jas);margin-top:4px}
 #date .time{font:500 26px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--gold2);margin-top:12px}
 #dwrap{position:relative;width:440px;margin:0 auto;padding:4px 0 6px}
-.reveal{position:absolute;inset:-6px 0;z-index:2;border:0;border-radius:20px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#4a2f10;background:linear-gradient(115deg,#d9a441,#f7dc95 30%,#c9952e 52%,#f3d58a 74%,#b9832a);background-size:260% 100%;animation:sheen 3.2s linear infinite;box-shadow:0 10px 26px rgba(138,90,20,.28),inset 0 0 0 2px rgba(255,253,248,.7),inset 0 0 0 7px rgba(168,119,42,.35);font:italic 600 27px/1.2 "Cormorant Garamond",Georgia,serif}
-.reveal svg{width:58px;height:58px;color:#5a3a12}
+.reveal{position:absolute;inset:-6px 0;z-index:2;border:1px solid var(--gold);border-radius:20px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--jas);background:radial-gradient(120% 90% at 50% 0%,#fffdf8,#fbf1dc 70%,#f5e4bf);box-shadow:0 10px 26px rgba(138,90,20,.16),inset 0 0 0 6px #fffdf8,inset 0 0 0 7px rgba(168,119,42,.55);overflow:hidden;font:italic 600 27px/1.2 "Cormorant Garamond",Georgia,serif}
+.reveal::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 3.6s ease-in-out infinite;pointer-events:none}
+.reveal svg{width:58px;height:58px;color:var(--gold2)}
 .reveal:focus-visible{outline:3px solid var(--jas);outline-offset:4px}
 .reveal.open{pointer-events:none}
-@keyframes sheen{to{background-position:-260% 0}}
+@keyframes sheen{0%,35%{transform:translateX(-100%)}75%,100%{transform:translateX(100%)}}
 html[lang=ta] .reveal{font-size:21px}
 .spk{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px;border-radius:50%;z-index:3;pointer-events:none}
 #date .div{width:200px;height:1px;background:var(--gold);opacity:.5;margin:26px auto}
