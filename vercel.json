@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/abbiraami", "destination": "/index.html" },
+    { "source": "/abbiraami/", "destination": "/index.html" },
+    { "source": "/hitheshvar", "destination": "/index.html" },
+    { "source": "/hitheshvar/", "destination": "/index.html" }
+  ]
+}
