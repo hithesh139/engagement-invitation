@@ -675,7 +675,7 @@ const frame=()=>{
  cur=cur<0||reduced?t:cur+(t-cur)*.14;
  if(Math.abs(t-cur)<1)cur=t;
  seek(cur);
- if(cur>26200&&!revealed)reveal();
+ if(cur>24600&&!revealed)window.openRingBox();
  raf=cur===t&&performance.now()-t0>INTRO?0:requestAnimationFrame(frame);
 };
 const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
