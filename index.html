@@ -633,9 +633,11 @@ let revealed=false;
 const reveal=()=>{
  if(revealed)return;revealed=true;$('dwrap').classList.remove('locked');
  const r=$('reveal');r.classList.add('open');
- const a=r.animate([{transform:'scale(1)',opacity:1},{transform:'scale(1.06)',opacity:1,offset:.25},{transform:'translateY(-26px) scale(.86)',opacity:0}],{duration:750,easing:'ease-in',fill:'forwards'});a.id='rv';
- setTimeout(()=>{r.hidden=true},800);
- const b=$('d3').animate([{transform:'scale(.9)',textShadow:'0 0 0 rgba(255,190,80,0)'},{transform:'scale(1.08)',textShadow:'0 0 22px rgba(255,190,80,.9)',offset:.5},{transform:'scale(1)',textShadow:'0 0 0 rgba(255,190,80,0)'}],{duration:1300,delay:250,easing:'ease-out'});b.id='rv';
+ // the box sinks softly while the date pops up out of it
+ const a=r.animate([{opacity:1,transform:'none'},{opacity:.85,transform:'translateY(8px) scale(.95)',offset:.25},{opacity:0,transform:'translateY(40px) scale(.7)'}],{duration:520,easing:'cubic-bezier(.4,0,.6,1)',fill:'forwards'});a.id='rv';
+ setTimeout(()=>{r.hidden=true},540);
+ ['d2','d3','d4'].forEach((id,i)=>{const k=$(id).animate([{scale:'.1',translate:'0 30px',filter:'blur(2px)'},{scale:'1.12',translate:'0 -8px',filter:'blur(0)',offset:.6},{scale:'.97',translate:'0 2px',offset:.8},{scale:'1',translate:'0 0',filter:'blur(0)'}],{duration:850,delay:120+i*110,easing:'cubic-bezier(.2,.9,.3,1)',fill:'backwards'});k.id='rv'});
+ const b=$('d3').animate([{textShadow:'0 0 0 rgba(255,190,80,0)'},{textShadow:'0 0 24px rgba(255,190,80,.95)',offset:.5},{textShadow:'0 0 0 rgba(255,190,80,0)'}],{duration:1400,delay:500,easing:'ease-out'});b.id='rv';
  const cols=['#f9c23c','#e8456a','#f08a1c','#d9a441','#c21f7a','#fff2b0'];
  for(let i=0;i<46;i++){const s=document.createElement('i');s.className='spk';s.style.background=cols[i%6];$('dwrap').appendChild(s);
   const ang=Math.random()*Math.PI*2,d=90+Math.random()*170;
@@ -650,7 +652,7 @@ const reveal=()=>{
   $('bxRing').animate([{opacity:0,transform:'translateY(14px) scale(.8)'},{opacity:1,transform:'translateY(-6px) scale(1.08)'}],{duration:600,delay:450,easing:'cubic-bezier(.2,.8,.3,1)',fill:'forwards'});
   $('bxGlow').animate([{opacity:0,transform:'scale(.5)'},{opacity:1,transform:'scale(1.1)'}],{duration:700,delay:500,fill:'forwards'});
   $('bxSpark').animate([{opacity:0,transform:'scale(.3) rotate(-30deg)'},{opacity:1,transform:'scale(1.1) rotate(0)',offset:.5},{opacity:.9,transform:'scale(1)'}],{duration:800,delay:700,fill:'forwards'});
-  setTimeout(reveal,1500)};
+  setTimeout(reveal,1150)};
  btn.addEventListener('click',open);window.openRingBox=open;
 }
 window.revealDate=reveal;
