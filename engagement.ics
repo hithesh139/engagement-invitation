@@ -10,8 +10,8 @@ DTSTART:20270208T033000Z
 DTEND:20270208T050000Z
 SUMMARY:Engagement of Hitheshvar R R & Abbiraami V R
 LOCATION:Mango Meadows\, Salem\, Tamil Nadu
-DESCRIPTION:Engagement ceremony\, 9:00 to 10:30 AM. Directions: https://maps.app.goo.gl/mPRbHtMac7SxqhMr8\nInvitation: https://hithu-abbi.vercel.app/
-URL:https://hithu-abbi.vercel.app/
+DESCRIPTION:Engagement ceremony\, 9:00 to 10:30 AM. Directions: https://maps.app.goo.gl/mPRbHtMac7SxqhMr8\nInvitation: https://abbi-hithu.in/
+URL:https://abbi-hithu.in/
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
